@@ -1,0 +1,39 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install deps
+        run: pip install jsonschema openpyxl
+      - name: Attempt source fetch (failures stay recorded gaps)
+        run: python tools/fetch_source.py
+      - name: Extract tables where fetched
+        run: python tools/extract_tables.py
+      - name: Validate schemas, integrity, provenance
+        run: python tools/validate.py
+      - name: Eval gold examples vs resolver
+        run: python tools/eval.py
+      - name: Build artifacts (smoke test)
+        run: |
+          python tools/build_docs.py
+          python tools/build_dist.py
+          python tools/build_site.py
+      - name: Upload raw manifest on any path
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-manifest
+          path: raw/manifest.json

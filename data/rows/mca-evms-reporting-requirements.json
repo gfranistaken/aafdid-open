@@ -1,0 +1,50 @@
+{
+  "slug": "mca-evms-reporting-requirements",
+  "url": "https://www.waru.edu/aafdid/EVMS-Reporting-Requirements",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "mca-evms-reporting-requirements",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "contract_value": "< $20M",
+            "applicability": "Not required",
+            "notes": "Integrated Program Management Data and Analysis Report (IPMDAR) may be used if cost and/or schedule reporting is requested by the program management office.",
+            "source": "Integrated Program Management Data and Analysis Report (IPMDAR) DID DI-MGMT-81861"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "99769d2ec95c9b1fdc46baedf539733a051a2458ba7b5ef39fae955687b347cd"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "contract_value": "≥ $20M & < $100M",
+            "applicability": "Required monthly when EVMS requirement is on contract",
+            "notes": "All IPMDAR datasets/files must be included in the CDRL. Tailoring in accordance with DI-MGMT-81861 and Implementation Guide is allowed.",
+            "source": "Integrated Program Management Data and Analysis Report (IPMDAR) DID DI-MGMT-81861"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "5b269cccc40bf079b76e9d4e0efa3b8949cc2c5a0131f57e5ba9ef3dd7c0f040"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "contract_value": "≥ $100M",
+            "applicability": "Required monthly when EVMS requirement is on contract",
+            "notes": "IPMDAR is required. All files are required.",
+            "source": "Integrated Program Management Data and Analysis Report (IPMDAR) DID DI-MGMT-81861"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "6667c8d38f414f5de74eeff322f5f5f2a84d302a0871da4e5a070d9bb2fc9e29"
+        }
+      ]
+    }
+  ]
+}

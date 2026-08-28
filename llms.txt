@@ -1,0 +1,36 @@
+# llms.txt — aafdid-open
+
+> Unofficial open dataset of the Adaptive Acquisition Framework Document
+> Identification (AAFDID) tool (waru.edu/aafdid). Not authoritative; every
+> requirement points at its binding source.
+
+Upload-only models should take ONE bundle from dist/. Tool-using agents should
+take the JSON + MCP server. Crawlers should index docs/.
+
+## Bundles (start here)
+- [dist/aafdid-complete.md](dist/aafdid-complete.md): process + glossary + intake + procedure + output template + all pathways + all requirements + examples. For large-context models.
+- [dist/aafdid-lite.md](dist/aafdid-lite.md): same core, pathway summaries only. For small context windows.
+- [dist/aafdid-uca.md](dist/aafdid-uca.md), [mta](dist/aafdid-mta.md), [mca](dist/aafdid-mca.md), [swa](dist/aafdid-swa.md), [dbs](dist/aafdid-dbs.md): one-pathway bundles.
+- [dist/aafdid-data.json](dist/aafdid-data.json): full dataset as JSON.
+- [dist/MANIFEST.md](dist/MANIFEST.md): token counts per bundle.
+
+## Procedure (read in order when answering)
+- [INTAKE.md](INTAKE.md): questionnaire mapping program context to profile fields.
+- [PROCEDURE.md](PROCEDURE.md): the decision procedure in prose (no tools needed).
+- [OUTPUT_TEMPLATE.md](OUTPUT_TEMPLATE.md): canonical answer shape.
+
+## Reference
+- [docs/PROCESS.md](docs/PROCESS.md): what AAFDID is, MDID→AAFDID, tailoring, AIR, renumbering crosswalk.
+- [docs/GLOSSARY.md](docs/GLOSSARY.md): every acronym used here.
+- [docs/pathways/](docs/pathways/) and [docs/requirements/](docs/requirements/): one file each, retrieval-optimized.
+
+## Data & integrity
+- [data/](data/): pathways.json, events.json, sources.json, requirements.json, crosswalk-title10.json (schemas in schema/).
+- [raw/manifest.json](raw/manifest.json): fetch provenance (url, timestamp, status, sha256).
+- [data/DATASET_CARD.md](data/DATASET_CARD.md): coverage, gaps, known limitations.
+- [EXTRACTION_REPORT.md](EXTRACTION_REPORT.md): pages fetched, rows, failures, judgment calls.
+
+## Optional
+- [examples/](examples/): gold profile→answer pairs; doubles as benchmark suite.
+- [mcp/server.py](mcp/server.py): stdio MCP server (list_pathways, get_requirements, …).
+- [integrations/](integrations/): ready-made system prompts per platform.

@@ -1,0 +1,124 @@
+{
+  "slug": "swa-clinger-cohen-act-compliance",
+  "url": "https://www.waru.edu/aafdid/SWA-Clinger-Cohen-Act-Compliance",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "swa-clinger-cohen-act-compliance",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "action": "Conduct an analysis of alternatives",
+            "documentation": "Acquisition Strategy (Business Strategy section)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "4e85b607e015b57fbb603c007a49f5d8510e64b924924d855e40a6df6d3757e9"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "action": "Conduct an economic analysis that includes a calculation of the return on investment; or for non-AIS programs, conduct a life-cycle cost estimate.",
+            "documentation": "Component Cost Estimate, Component Cost Position"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "88ec648f55a74917777e5f34187aac58a28548fa7f33dcd79a76cc4124ee1208"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "action": "Determination that the acquisition supports core, priority functions of the DoD.",
+            "documentation": "Capability Needs Statement (Capabilities section)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "e1a71cea9ef27b86afb4f98e6aa55b289d6d7b7ade71534a27e1f8822c5f5433"
+        },
+        {
+          "row_index": 3,
+          "cells": {
+            "action": "Determine that no private sector or government source can better support the function",
+            "documentation": "Acquisition Strategy"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "38187f032779f877fb106968254ae31e46bc29c2b0337d66ccbcd829ad46dc81"
+        },
+        {
+          "row_index": 4,
+          "cells": {
+            "action": "Develop clearly established measures and accountability for program progress.",
+            "documentation": "Acquisition Strategy (Program Metrics, Value Assessment)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "0200868375193b198818aa21948151797af95fdff97e47d54179d22170856562"
+        },
+        {
+          "row_index": 5,
+          "cells": {
+            "action": "Ensure that the acquisition is consistent with the DoD Information Enterprise policies and architecture, to include relevant standards.",
+            "documentation": "System Architecture"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "f91b1ed0941cd465dec7ca6839a693353863cee860e157a1fa29aeb59130d19c"
+        },
+        {
+          "row_index": 6,
+          "cells": {
+            "action": "Ensure that the program has a Cybersecurity Strategy that is consistent with DoD policies, standards and architectures, to include relevant standards.",
+            "documentation": "Cybersecurity Strategy"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "076608aba6a48bb1c6caa197401d9cf77787e8868bb7e4ad458d3d0e0dc69959"
+        },
+        {
+          "row_index": 7,
+          "cells": {
+            "action": "Ensure, to the maximum extent practicable, (1) modular contracting has been used, and (2) the program is being implemented in phased, successive increments, each of which meets part of the mission need and delivers measurable benefit, independent of....",
+            "documentation": "Acquisition Strategy (Contracting Strategy section)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "36f1f2f02e5c492ff254102fe8e0b4be72f3af55f49f4d124cb944f342ded7e8"
+        },
+        {
+          "row_index": 8,
+          "cells": {
+            "action": "Establish outcome-based performance measures linked to strategic goals",
+            "documentation": "Capability Needs Statement (Performance Attributes section)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "bc86ae98e6cc932832bd1f477cf0bd278ebab1b029d0ce8420b0a9dc57946248"
+        },
+        {
+          "row_index": 9,
+          "cells": {
+            "action": "Redesign the processes that the system supports to reduce costs, improve effectiveness and maximize the use of",
+            "documentation": "Capability Needs Statement (Program Summary section)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "5624fb038e00b4238a5e59d11ea1bbfe96a52623db1cf0d5bc74720ba7a80311"
+        },
+        {
+          "row_index": 10,
+          "cells": {
+            "action": "Register Mission-Critical and Mission-Essential systems with the DoD CIO.",
+            "documentation": "DoD Information Technology Portfolio Repository"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "6f8b9755956e9e45a019ff60a00b7b59fca48c9ee490e85346a77a5e6f6e6f88"
+        }
+      ]
+    }
+  ]
+}

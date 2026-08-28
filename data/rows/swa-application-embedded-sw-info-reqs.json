@@ -1,0 +1,410 @@
+{
+  "slug": "swa-application-embedded-sw-info-reqs",
+  "url": "https://www.waru.edu/aafdid/SWA-Application-and-Embedded-SW-Information-Requirements",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "swa-application-embedded-sw-info-reqs",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "name": "Program Protection Plan",
+            "execution_phase": "Each Decision Point",
+            "source": "DoDI 5000.83",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "e0a50e9c47562831c367b24c95c09d4408ac4e190f1ede084f1564c291b06b02"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "name": "Acquisition Decision Memorandum (ADM) signed by Decision Authority authorizing use of SWP",
+            "execution_phase": "Entering the Planning Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "249ff0c80585c74d06fc22845f8b458894457314dd8e1165acd951e1e7b025db"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "name": "Draft Capability Needs Statement",
+            "execution_phase": "Entering the Planning Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "012370fbcbeb42deff09c4e800a746d3ad2abc3e4efe3c61a80ffa1faecb58d0"
+        },
+        {
+          "row_index": 3,
+          "cells": {
+            "name": "Acquisition Strategy (acquisition approach, risk management, business strategy, contract strategy, IP strategy, logistics/sustainment, etc.)",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "10 USC 4211 {formerly 2431a} DoDI 5000.87",
+            "type": "Statutory for major programs (> ACAT II) Regulatory for others"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "f20e082f1c2ca71907c1bc616c5df88d4abaf0adbb725895fa1a150e0802411b"
+        },
+        {
+          "row_index": 4,
+          "cells": {
+            "name": "Bandwidth Requirements Review (part of ISP or other related document)",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "§1047, P.L. 110-417",
+            "type": "Statutory for programs (> ACAT II) Regulatory for Others"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "3d20710407d70a2c076f7873d488541aa1353daf13975936fc0ff6b442ce751d"
+        },
+        {
+          "row_index": 5,
+          "cells": {
+            "name": "Capability Needs Statement",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "fae7b4c6ac22328f007aa0fbf1cf5c7f00e0ee4d5703d9f769a9932d5c9b2836"
+        },
+        {
+          "row_index": 6,
+          "cells": {
+            "name": "Clinger Cohen Act (CCA) Compliance (see CCA table)",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "DoDI 5000.82 Subtitle III of Title 40",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "47c9526c80f06150243f42d39dfe29f0c5c530dd5793679e11a65a5d80f0e1dd"
+        },
+        {
+          "row_index": 7,
+          "cells": {
+            "name": "Cost Analysis Requirements Document",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "DoDI 5000.73",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "5ea06103b7d081fb7a536eca7887cb3bb45aa41bf0e96c36d90e2e87d8bb7747"
+        },
+        {
+          "row_index": 8,
+          "cells": {
+            "name": "Cybersecurity Strategy (may be part of Acquisition Strategy or standalone document)",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "40 USC 11313 DoDI 5000.87",
+            "type": "Statutory for Mission Critical and Mission Essential IT programs"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "5d2305d537e61b7466598957f294137dafef99c357e30aa8a639f31cbb78b38a"
+        },
+        {
+          "row_index": 9,
+          "cells": {
+            "name": "Intellectual Property Strategy (may be part of Acquisition Strategy)",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "916b8e883d3305d26da94212bfc21c6926c41ea0c7de471e4afb1b68962c05c7"
+        },
+        {
+          "row_index": 10,
+          "cells": {
+            "name": "Market Research (Part of Acquisition Strategy)",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "10 USC 3453 {formerly 2377} 41 USC 3306(a)(1)",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "0410c066009ce0207e0a63eddbd945ac6556df59078149f1346470508fd27f60"
+        },
+        {
+          "row_index": 11,
+          "cells": {
+            "name": "Product Support Strategy including Business Case Analysis (may be part of Acquisition Strategy)",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "ece48d36e3b645b5148f50e90431497a8a3537f4ec558fc36d656c9839dba41a"
+        },
+        {
+          "row_index": 12,
+          "cells": {
+            "name": "Program Cost Estimate and Independent Cost Estimate",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "DoDI 5000.87 DoDI 5000.73",
+            "type": "CAPE ICE for programs > ACAT II unless delegated"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "ea5ba1da31afd8b9926ce39f715f3f8c5a4767a31521ab6da18645c654535edc"
+        },
+        {
+          "row_index": 13,
+          "cells": {
+            "name": "Test Strategy (may be part of Acquisition Strategy)",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory Programs on DOT&E Oversight list may require a TEMP"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "adc3dd119add8540c38a29325bec4e5bff1c3b188ce7fef77000fdad6a660f99"
+        },
+        {
+          "row_index": 14,
+          "cells": {
+            "name": "User Agreement",
+            "execution_phase": "Entering the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "08f7b17c1b1237a37cefcf14ab36dd97e71f1005abec358dfc376d1fd51cc587"
+        },
+        {
+          "row_index": 15,
+          "cells": {
+            "name": "Clinger Cohen Act (CCA) Compliance (see CCA table)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.82 Subtitle III of Title 40",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "a1f3e5738488286a453b2c7cb37835eb77be189de4032deb5186e4cd80e3a2af"
+        },
+        {
+          "row_index": 16,
+          "cells": {
+            "name": "Contractor Business Data Report (CTRs with $250M)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.73",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "7ae1613f6273ae374f031473a90d60e413221949e07bd6b575fc2f8b3af67af6"
+        },
+        {
+          "row_index": 17,
+          "cells": {
+            "name": "Contractor Cost Data Report ($100M+ contracts)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.73",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "3b45cb57b67ba25860a850dd427397c06674d5ef75de88bbdb0b61ded756851d"
+        },
+        {
+          "row_index": 18,
+          "cells": {
+            "name": "Core Logistics Determination (CLD)/Core Logistics and Sustaining Workloads Estimate (CLSWE)",
+            "execution_phase": "During the Execution Phase",
+            "source": "10 USC 2464",
+            "type": "Statutory for programs with “software maintenance\""
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "a282ec2553de0fb4cb6070dfb3564913842f3068dd23c28b80059e4fcd6ee67d"
+        },
+        {
+          "row_index": 19,
+          "cells": {
+            "name": "DOT&E Report on Initial Operational Test and Evaluation (IOT&E)",
+            "execution_phase": "During the Execution Phase",
+            "source": "10 USC 4171 {formerly 2399} 10 USC 139",
+            "type": "Statutory for programs on the DOT&E Oversight List"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "535d2ca1df9f71ee6a8dc1541fe30e3611d68788ee023c5ae2a7aa0ec9fcbb65"
+        },
+        {
+          "row_index": 20,
+          "cells": {
+            "name": "Maintenance and Repair Parts Data Report ($100M+ Programs)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.73",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "4b37494dd642cd921be0ddc31c175bdfe3a13ef96fa7a3c9d5be90b9fb677515"
+        },
+        {
+          "row_index": 21,
+          "cells": {
+            "name": "Operational Test Plan",
+            "execution_phase": "During the Execution Phase",
+            "source": "10 USC 4171 {formerly 2399}",
+            "type": "Statutory for programs on the DOT&E Oversight List"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "2adb528f0f40e2aee9cb54b1dcf1d67a5dbc8fbb600f6d706797769708fa44e0"
+        },
+        {
+          "row_index": 22,
+          "cells": {
+            "name": "Periodic updates to cost estimate and CARD",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "c7849aa1c5c5e8138719875d12373283ae3649fe94100d34fcd227bc18beb336"
+        },
+        {
+          "row_index": 23,
+          "cells": {
+            "name": "Periodic updates to strategies (acquisition, contracting, test, cybersecurity, IP, product support)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Statutory/ Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "31d1931b1eda7fd02c2e91056a8e3fcb14a3518eabd91e557832daa442a575b1"
+        },
+        {
+          "row_index": 24,
+          "cells": {
+            "name": "Post Implementation Review",
+            "execution_phase": "During the Execution Phase",
+            "source": "40 USC 11313 DoDI 5000.82",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "69d720ea6398977756c1cd8c75c17293f1f38903c535f61537fa8dafdcaf7791"
+        },
+        {
+          "row_index": 25,
+          "cells": {
+            "name": "Product Roadmap or equivalent",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "f89afec2cbe4a3b21b98a595be842ee1b7e97f9e47a72064c78c08222fc56dea"
+        },
+        {
+          "row_index": 26,
+          "cells": {
+            "name": "Program Backlog or equivalent",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "adad75d41fc62d58750eddf4db03825a7727a33a400101454d2166fcac99b6f7"
+        },
+        {
+          "row_index": 27,
+          "cells": {
+            "name": "Program Metrics",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "adb6cde593411549871829b244bbde3b734488b437036f408a142339424befc5"
+        },
+        {
+          "row_index": 28,
+          "cells": {
+            "name": "Semi-Annual Data Reporting to OUSD(A&S)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "86393cf074fc718c74edac5aad305a0e1484c3fdbb89121e74523d28018414c0"
+        },
+        {
+          "row_index": 29,
+          "cells": {
+            "name": "Software Resources Data Report ($100M+ Programs)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.73",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "94905737e8bb52fe3a2990ff9ecceab4515966412f8a9078e52bf8b02181880a"
+        },
+        {
+          "row_index": 30,
+          "cells": {
+            "name": "System Architecture",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "b84c9d136257b86df1ab6b788aab908111c62c38cc154c8f63efaacd73e8ebfa"
+        },
+        {
+          "row_index": 31,
+          "cells": {
+            "name": "Technical Data Report ($100M+ Programs)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.73",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "ef2371baae5662932730fbaf0569ba789e2d7d2cb82103c38c775286240aa153"
+        },
+        {
+          "row_index": 32,
+          "cells": {
+            "name": "Value Assessment (at least annually)",
+            "execution_phase": "During the Execution Phase",
+            "source": "DoDI 5000.87",
+            "type": "Regulatory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "4aed2c3e2dcd12b930b289fe1966c7ab0e2bfd6d1f5a67cdaa69d199d1ba9b0b"
+        }
+      ]
+    }
+  ]
+}

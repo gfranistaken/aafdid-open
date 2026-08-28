@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/aafdid-open/schema/source.schema.json",
+  "title": "Binding source citation",
+  "type": "object",
+  "required": ["id", "kind", "citation_current", "citation_legacy", "title", "url", "notes"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9.]+$", "examples": ["10usc4201", "dodi5000.85"]},
+    "kind": {"enum": ["us_code", "dodi", "instruction", "regulation", "policy_memorandum", "standard", "webpage", "other"]},
+    "citation_current": {"type": "string", "minLength": 1, "description": "Exact current citation as observed in fetched page or export."},
+    "citation_legacy": {"type": "array", "items": {"type": "string"}, "description": "Pre-renumbering citations; must have a matching entry in data/crosswalk-title10.json when a Title 10 section."},
+    "title": {"type": "string", "minLength": 1},
+    "url": {"type": "string", "format": "uri"},
+    "notes": {"type": "string"}
+  },
+  "allOf": [{
+    "if": {"properties": {"id": {"pattern": "^10usc"}}},
+    "then": {"properties": {"kind": {"const": "us_code"}}}
+  }]
+}

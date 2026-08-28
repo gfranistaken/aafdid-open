@@ -1,0 +1,86 @@
+{
+  "slug": "uca-unique-information-requirements",
+  "url": "https://www.waru.edu/aafdid/UCA-Unique-Information-Requirements",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "uca-unique-information-requirements",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "name": "Assessment Approach",
+            "acat_ii": "",
+            "acat_iii_or_below": "",
+            "development": "",
+            "production": "",
+            "other": "",
+            "source": "Section 4172 of Title 10 U.S.C. {formerly 2366} (see DoDI 5000.02); Section 4171 of Title 10 U.S.C. {formerly 2399} (see DoDI 5000.02)",
+            "type": "Statutory"
+          },
+          "notes": [
+            "STATUTORY; only required for programs responding to urgent capability acquisitions. - For programs under DOT&E oversight, operational and live fire test plans will be submitted to DOT&E for approval at the Development Milestone; post-deployment assessment plans will be submitted to DOT&E for approval at the Production and Deployment Milestone. DOT&E will ensure that testing is rigorous enough to rapidly evaluate critical operational issues. Test Plans submitted for DOT&E approval are required to be delivered 60 days before the start of testing. - Programs not under DOT&E oversight are approved at the Service level; the program may require a rapid and focused operational assessment and live fire testing (if applicable) prior to deploying an urgent need solution. The Acquisition Approach will identify any requirements to evaluate health, safety, operational effectiveness, suitability, environmental factors, supportability and survivability."
+          ],
+          "note_captured": true,
+          "row_hash": "839f713a87f1307d9726c7f1c73edb2b0f094c0ac315b18100f3382f0af054d4"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "name": "Course of Action Analysis",
+            "acat_ii": "",
+            "acat_iii_or_below": "",
+            "development": "",
+            "production": "",
+            "other": "",
+            "source": "Meets the assessment requirements of Subtitle III of Title 40, U.S.C.",
+            "type": "Statutory"
+          },
+          "notes": [
+            "STATUTORY; replaces and serves as the Analysis of Alternatives. Approved by the MDA. For JUONs, JEONs, critical warfighter issues identified by the Warfighter SIG, and SecDef or DepSecDef RAA determinations, a copy is due to the Executive Director, JRAC, within 3 business days of MDA approval."
+          ],
+          "note_captured": true,
+          "row_hash": "180e9355e7e0477630df76f0b57bdd8ee3766cd0d11e5959c15356280d86d0a5"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "name": "Disposition Authority's Report to the DoD Component Head",
+            "acat_ii": "",
+            "acat_iii_or_below": "",
+            "development": "",
+            "production": "",
+            "other": "",
+            "source": "Para. 4.5.e. of DoDI 5000.81",
+            "type": "Regulatory"
+          },
+          "notes": [
+            "Regulatory. Based on the disposition official’s recommendation in the Disposition Analysis, the Component Head will determine and document the disposition of the initiative and process it in accordance with applicable Component and requirements authority procedures. INFORMATION ACAT SOURCE TYPE REQUIREMENT DEVELOPMENT PRODUCTION OTHER II ≤ III"
+          ],
+          "note_captured": true,
+          "row_hash": "ed8faf9561a7fbd286d332cdaf2e3cc62e84c4987158dd3beb7899a750b28617"
+        },
+        {
+          "row_index": 3,
+          "cells": {
+            "name": "Rapid Acquisition Authority (RAA) Recommendation",
+            "acat_ii": "",
+            "acat_iii_or_below": "",
+            "development": "",
+            "production": "",
+            "other": "",
+            "source": "Section 806(c) of Public Law (PL) 107- 314",
+            "type": "Statutory"
+          },
+          "notes": [
+            "STATUTORY. Optional request to the SecDef or DepSecDef for RAA. Considered as part of the development of the Acquisition Strategy. MDA approves the decision to request RAA at the Development Milestone."
+          ],
+          "note_captured": true,
+          "row_hash": "2d2bb426b814bf73e5650db0e5d0f052f7f659c9645ee9436322b1607636b0e8"
+        }
+      ]
+    }
+  ]
+}

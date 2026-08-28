@@ -1,0 +1,35 @@
+name: drift
+
+on:
+  schedule:
+    - cron: "0 13 * *1"   # Mondays 13:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Re-fetch sources and compare hashes
+        run: python tools/diff_source.py
+      - name: Open/update issue if anything changed
+        id: issue
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Source drift detected"
+          content-filepath: DRIFT.md
+          labels: |
+            drift
+            data
+      - name: Upload DRIFT.md
+        uses: actions/upload-artifact@v4
+        with:
+          name: drift-report
+          path: DRIFT.md

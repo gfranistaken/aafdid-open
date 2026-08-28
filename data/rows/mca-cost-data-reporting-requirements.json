@@ -1,0 +1,83 @@
+{
+  "slug": "mca-cost-data-reporting-requirements",
+  "url": "https://www.waru.edu/aafdid/Cost-Data-Reporting-Requirements",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "mca-cost-data-reporting-requirements",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "name": "Contractor Business Data Report",
+            "when_required": "Required for contractor business entities (e.g., plant, site, or business unit) responsible for contracts or subcontracts with CSDR requirements that are expected to exceed $250 million, then-year dollars. Not required for business units based solely on CSDR requirement Middle Tier Acquisition Program contracts."
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "7c9e27b9877fddb506fd7e4e044f3cea3ac7fd76667b796a8249a0e3dd92d257"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "name": "Contractor Cost Data Report",
+            "when_required": {
+              "acat_i_ii_programs": "All contracts, subcontracts, government-performed efforts, and major components (e.g., government furnished equipment), including FMS and programs in sustainment, regardless of acquisition phase and contract type, including non-FAR agreements, valued at more than $50 million, then-year dollars, for current and former ACAT I – II programs. High-risk or high-technical-interest, as determined by the CSDR plan approval authority, or software contracts priced between $20 million and $50 million, then-year dollars.",
+              "information_system_programs": "All contracts, subcontracts, government-performed efforts, and major components (e.g., government furnished equipment), regardless of acquisition phase and contract type, including non-FAR agreements, valued at more than $50 million, then-year dollars, for IS programs anticipated to exceed $100 million, then-year dollars, in acquisition expenditures. High-risk or high-technical-interest, as determined by the CSDR plan approval authority, or software contracts priced between $20 million and $50 million, then-year dollars.",
+              "middle_tier_acquisition_programs": "All contracts, subcontracts, government-performed efforts, and major components (e.g., government furnished equipment), regardless of acquisition phase and contract type, including non-FAR agreements, valued at more than $20 million, then-year dollars, for Middle Tier Acquisition Programs anticipated to exceed $100 million, then-year dollars, in acquisition expenditures.",
+              "other_programs_gt_100m": "May be required at the discretion of the CSDR approval authority for all high interest or high-risk contracts, subcontracts, or government-performed efforts.",
+              "not_required": "Contracts on programs with anticipated acquisition expenditures less than $100 million, then-year dollars. Contracts priced below $20 million, then-year dollars. PM requests and obtains approval from the DDCA for a reporting waiver (e.g., procurement of commercial systems)."
+            }
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "1a5b7556c2142169ac6e83b84fec06a23ccdcdb514d091e4f4195a215ef77de5"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "name": "Maintenance and Repair Parts Data Report",
+            "when_required": "All sustainment contracts, government-performed efforts, and major components (e.g., government furnished equipment), regardless of contract type, including non-FAR agreements, valued at more than $50 million, then-year dollars, for programs that exceed ACAT I-II level thresholds and IS programs that are anticipated to exceed $100 million, then-year dollars, when equivalent information cannot be provided by the program manager, at the discretion of the CSDR plan approval authority."
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "589f08acdb999c3ff563e37a9b9931238906e08b20adf9bfcdfb1bccd6696e69"
+        },
+        {
+          "row_index": 3,
+          "cells": {
+            "name": "Program Resource Distribution Table",
+            "when_required": "ACAT I-II Level Programs: All contracts, subcontracts, government-performed efforts, and major components (e.g., government furnished equipment), including foreign military sales (FMS) and programs in sustainment, regardless of acquisition phase and contract type, including non-Federal Acquisition Regulation (FAR) agreements, valued at more than $50 million, then-year dollars, for ACAT I-II level programs. High-risk or high-technical-interest, as determined by the CSDR plan approval authority, or software contracts priced between $20 million and $50 million, then-year dollars."
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "33ff523292ee2b8cae8bcc3e656266542c2da2ffe10d3af10121452efa5ca1bc"
+        },
+        {
+          "row_index": 4,
+          "cells": {
+            "name": "Software Resources Data Report",
+            "when_required": {
+              "development_and_erp_efforts": "All contracts, subcontracts, and government-performed efforts, regardless of acquisition phase and contract type, including non-FAR agreements, for developing and/or producing software valued at more than $20 million, then-year dollars, for: Programs that exceed the ACAT I-II level thresholds. IS programs anticipated to exceed $100 million, then-year dollars, in acquisition expenditures. All contracts, subcontracts, government-performed efforts, and major components (e.g., government furnished equipment), regardless of acquisition phase and contract type, including non-FAR agreements, valued at more than $20 million, then-year dollars, for Middle Tier Acquisition Programs anticipated to exceed $100 million, then-year dollars, in acquisition expenditures. High-risk or high-technical-interest software efforts estimated below $20 million, then-year dollars, as determined by the CSDR plan approval authority, if the overall effort inclusive of non-software efforts exceeds $20 million, then-year dollars.",
+              "maintenance_efforts": "For all contracts, subcontracts, and government-performed efforts, regardless of acquisition phase and contract type, including non-FAR agreements, for: Programs with previous SRDR development or enterprise resource planning requirements or software maintenance efforts of more than $20 million, then-year dollars. Programs that exceed the ACAT I-II level thresholds. IS programs anticipated to exceed $100 million, then-year dollars, in acquisition expenditures."
+            }
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "b902eed70a626da986f869a92166dae02c827b853bc717772793f4bf02c3e31e"
+        },
+        {
+          "row_index": 5,
+          "cells": {
+            "name": "Technical Data Report",
+            "when_required": "All contracts, government-performed efforts, and major components (e.g., government furnished equipment), regardless of acquisition phase and contract type, including non-FAR agreements, valued at more than $50 million, then-year dollars, for programs that exceed the ACAT I and II level threshold and IS programs anticipated to exceed $100 million, then-year dollars, in acquisition expenditures when equivalent information cannot be provided by the program manager, at the discretion of the CSDR plan approval authority."
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "52e912c0eb354ecedadd55b3a5340ad334c079c795c1f8b8e31fafeb8e728891"
+        }
+      ]
+    }
+  ]
+}

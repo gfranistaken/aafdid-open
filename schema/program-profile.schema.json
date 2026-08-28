@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/aafdid-open/schema/program-profile.schema.json",
+  "title": "AAFDID program profile (intake)",
+  "type": "object",
+  "required": ["pathway_id", "unknown_fields"],
+  "additionalProperties": false,
+  "properties": {
+    "pathway_id": {"enum": ["uca", "mta", "mca", "swa", "dbs", "aos", null, "undetermined"]},
+    "acat": {"type": ["string", "null"], "examples": ["ACAT I", "ACAT II", "ACAT III", null]},
+    "is_mdap": {"type": ["boolean", "null"]},
+    "is_major_system": {"type": ["boolean", "null"], "description": "MTA tables mark rows MAJOR SYSTEMS / NON-MAJOR SYSTEMS; record which applies. Gates several MTA requirements."},
+    "is_business_system": {"type": ["boolean", "null"]},
+    "is_software_intensive": {"type": ["boolean", "null"]},
+    "mta_subpath": {"enum": ["rapid_prototyping", "rapid_fielding", null]},
+    "swa_type": {"enum": ["application", "embedded", null]},
+    "current_event_id": {"type": ["string", "null"], "pattern": "^[a-z0-9]+(\\.[a-z0-9_]+)+$|^null$"},
+    "rdt_e_fy_dollars": {"type": ["number", "null"], "minimum": 0, "description": "RDT&E budget, FY dollars of the budget year; record the year used."},
+    "procurement_fy_dollars": {"type": ["number", "null"], "minimum": 0},
+    "uses_evm": {"type": ["boolean", "null"]},
+    "contract_value_dollars": {"type": ["number", "null"], "minimum": 0},
+    "pm_elected_optional_evms_reporting": {"type": ["boolean", "null"], "description": "True only if the PM elects the optional EVMS application/reporting tiers that sources mark 'Not required' / 'may be applied at PM discretion' (below mandatory thresholds)."},
+    "has_cca_applicability": {"type": ["boolean", "null"]},
+    "milestone_decision_authority": {"type": ["string", "null"]},
+    "component": {"type": ["string", "null"], "description": "e.g. Army, Navy, Air Force, Space Force, NDA, USSF; verbatim from user."},
+    "unknown_fields": {"type": "array", "items": {"type": "string"}, "uniqueItems": true,
+      "description": "Every intake field the user could not answer. Resolvers mark requirements gated on these as undetermined, never dropped."}
+  },
+  "$comment": "Fields absent entirely are treated as unknown by resolve.py; unknown_fields makes absence explicit for audit."
+}

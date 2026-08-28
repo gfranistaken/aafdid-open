@@ -1,0 +1,970 @@
+[
+  {
+    "legacy": "10 USC 139",
+    "current": "10 USC 0139",
+    "title": "Director of Operational Test and Evaluation",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 1,
+      "row_hash": "dc2f4618a9b3fc397e0c53c152c18d68c03471bcddf9d9318462983824ad704d"
+    }
+  },
+  {
+    "legacy": "10 USC 1722a",
+    "current": "10 USC 1722a",
+    "title": "Special requirements for military personnel in the acquisition field",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 1,
+      "row_hash": "692b4d30b6c780f57ae9243103478854f7c21b1bf6069389861c3c8531d2284e"
+    }
+  },
+  {
+    "legacy": "10 USC 2222",
+    "current": "10 USC 2222",
+    "title": "DBS: business process reengineering; enterprise architecture; management",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 1,
+      "row_hash": "eb86b4070d8fbd58e2bfdd9f32e69638302a6caed8fa5607b94b0f4c8235c3e5"
+    }
+  },
+  {
+    "legacy": "10 USC 2350a",
+    "current": "10 USC 2350a",
+    "title": "Cooperative research and development agreements: NATO organizations; allied and friendly foreign countries",
+    "effective_note": "Title changed from 'Cooperative research and development agreements: NATO organizations; allied' to 'Cooperative research and development agreements: NATO organizations; allied and friendly foreign countries'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 1,
+      "row_hash": "06e57af8d99fbbc8d9805ca432b7248066775123859e1327a09d52bdc421520f"
+    }
+  },
+  {
+    "legacy": "10 USC 2357",
+    "current": "10 USC 2350a",
+    "title": "Technology protection features activities",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "80b7dff7059a223555092d744a3cffb3d6eab8fdf5ca2a373270f4667d6bdf88"
+    }
+  },
+  {
+    "legacy": "10 USC 2457",
+    "current": "10 USC 2457",
+    "title": "Standardization of equipment with North Atlantic Treaty Organization members",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "6f07f925582f4eebede0f3e44fa3c207cbf981e8cea080c1ad51e29ee4defbe4"
+    }
+  },
+  {
+    "legacy": "10 USC 2461",
+    "current": "10 USC 2461",
+    "title": "Public-private competition required before conversion to contractor performance",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "25120e126b2cd68a476ddb60f9d50f72aff94c98376821b67e2410ab97e113c9"
+    }
+  },
+  {
+    "legacy": "10 USC 2463",
+    "current": "10 USC 2463",
+    "title": "Guidelines and procedures for use of civilian employees to perform Department of Defense functions",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "21ba89cecb0a9ecf5d13cc5b44510e0175d84f48a5089b456228968e2248f205"
+    }
+  },
+  {
+    "legacy": "10 USC 2464",
+    "current": "10 USC 2464",
+    "title": "Core logistics capabilities",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "b2ec07f440f3bf8923035aa5f26fa03463107bf2368ebcfd0048fe8f6b5ff77b"
+    }
+  },
+  {
+    "legacy": "10 USC 2466",
+    "current": "10 USC 2466",
+    "title": "Limitations on the performance of depot- level maintenance of materiel",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "77f5f343fca2a697ffe4360981b54c248d0b4566e55ff128a55eb584d24154a7"
+    }
+  },
+  {
+    "legacy": "10 USC 2302",
+    "current": "10 USC 3004",
+    "title": "Head of an agency",
+    "effective_note": "Title changed from 'Definitions' to 'Head of an agency'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "32d1b8408102200016758a68c7e2e240e11811f6382d15269ce089c965e2de6d"
+    }
+  },
+  {
+    "legacy": "10 USC 2302d",
+    "current": "10 USC 3041(c)",
+    "title": "Major system",
+    "effective_note": "Title changed from 'Major system: definitional threshold amounts' to 'Major system'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "737980cca17bcac2bf1d26947b34d8282fcde71b891e1ecc8ac7f025c73ba87f"
+    }
+  },
+  {
+    "legacy": "10 USC 2546a",
+    "current": "10 USC 3102",
+    "title": "Customer-oriented acquisition system",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "f1ffe891650fc6a090238024d13d4134c4806b86fd722e20b6bfd725bc2a1fe2"
+    }
+  },
+  {
+    "legacy": "10 USC 2546",
+    "current": "10 USC 3103",
+    "title": "Civilian management of the defense acquisition",
+    "effective_note": "Title changed from 'Civilian management of the defense' to 'Civilian management of the defense acquisition'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 2,
+      "row_hash": "b890a666147bfecaaaf6944f1d189b134c22f1660f872b04b8826d406a46d5b7"
+    }
+  },
+  {
+    "legacy": "10 USC 2547",
+    "current": "10 USC 3104",
+    "title": "Acquisition-related functions of chiefs of the armed forces",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "bc71268627cf544133dd606185ca9a97d9be8fcb7505ea514cc4ad0bf99944db"
+    }
+  },
+  {
+    "legacy": "10 USC 2548",
+    "current": "10 USC 3105",
+    "title": "Elements of the defense acquisition system: performance assessments",
+    "effective_note": "Title changed from 'Performance assessments of the defense acquisition system' to 'Elements of the defense acquisition system: performance assessments'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "e7668113b8daae4ddbc44b787d055a48017bbbf634e24991a3565035c6d8f0aa"
+    }
+  },
+  {
+    "legacy": "10 USC 2548",
+    "current": "10 USC 3106",
+    "title": "Elements of the defense acquisition system: performance goals",
+    "effective_note": "Title changed from 'Performance assessments of the defense acquisition system' to 'Elements of the defense acquisition system: performance goals'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "98f1ab349e0c7df0f23e8e79c06f927214d7127fbaed737d90ce3df5b67539bd"
+    }
+  },
+  {
+    "legacy": "10 USC 2304",
+    "current": "10 USC 3201",
+    "title": "Full and open competition",
+    "effective_note": "Title changed from 'Contracts: competition requirements' to 'Full and open competition'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "868a3ad10a9c5900ce02d80e3be5ac62ce435d5027af118c4590378d08494d3b"
+    }
+  },
+  {
+    "legacy": "10 USC 2304",
+    "current": "10 USC 3203",
+    "title": "Exclusion of particular source or restriction of solicitation to small business concerns",
+    "effective_note": "Title changed from 'Contracts: competition requirements' to 'Exclusion of particular source or restriction of solicitation to small business concerns'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "6be2140d8041bc77e3a76e443970bece3b140323995735bde5d84ec91f042976"
+    }
+  },
+  {
+    "legacy": "10 USC 2304",
+    "current": "10 USC 3204",
+    "title": "Use of procedures other than competitive procedures",
+    "effective_note": "Title changed from 'Contracts: competition requirements' to 'Use of procedures other than competitive procedures'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "64a1789861209a48635ee2dcce8061deda217eedc14c6e8a57a5356a11cf6102"
+    }
+  },
+  {
+    "legacy": "10 USC 2304",
+    "current": "10 USC 3205",
+    "title": "Simplified procedures for small purchases",
+    "effective_note": "Title changed from 'Contracts: competition requirements' to 'Simplified procedures for small purchases'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "8845539119e2833682f36e35398e8a7fe05d142e8f975758d4eba062b277f169"
+    }
+  },
+  {
+    "legacy": "10 USC 2334",
+    "current": "10 USC 3221",
+    "title": "Director of Cost Assessment and Program Evaluation",
+    "effective_note": "Title changed from 'Independent cost estimation and cost analysis' to 'Director of Cost Assessment and Program Evaluation'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "a6d816bcbdf3ab29702d6d4dd6d284d2d32c6b45913c996017d149d2f54864f8"
+    }
+  },
+  {
+    "legacy": "10 USC 2334",
+    "current": "10 USC 3222",
+    "title": "Independent cost estimate required before approval",
+    "effective_note": "Title changed from 'Independent cost estimation and cost analysis' to 'Independent cost estimate required before approval'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "400d82a4c0aeded773bb163e13d22049856f230146e58e14c310bfe028106fc2"
+    }
+  },
+  {
+    "legacy": "10 USC 2334",
+    "current": "10 USC 3223",
+    "title": "Director: review of cost estimates, cost analyses, and records of the military departments and Defense Agencies",
+    "effective_note": "Title changed from 'Independent cost estimation and cost analysis' to 'Director: review of cost estimates, cost analyses, and records of the military departments and Defense Agencies'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 3,
+      "row_hash": "ba38e2dc3fe7fa253c6798515c1035374a179eb56486dce6f9cd1b0a4acf5f29"
+    }
+  },
+  {
+    "legacy": "10 USC 2334",
+    "current": "10 USC 3224",
+    "title": "Director: participation, concurrence, and approval in cost estimation",
+    "effective_note": "Title changed from 'Independent cost estimation and cost analysis' to 'Director: participation, concurrence, and approval in cost estimation'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "cfc94e660c15ef6d67c2395e03a5e60b78c9c9ab65a711d43fba4232846c78a4"
+    }
+  },
+  {
+    "legacy": "10 USC 2334",
+    "current": "10 USC 3225",
+    "title": "Discussion of risk in cost estimates",
+    "effective_note": "Title changed from 'Independent cost estimation and cost analysis' to 'Discussion of risk in cost estimates'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "3c35cb9f2cc24efaedcccfbe00b4e7e06d047660b76111d0cbffc370805eb142"
+    }
+  },
+  {
+    "legacy": "10 USC 2334",
+    "current": "10 USC 3226",
+    "title": "Estimates for program baseline and analyses and targets for contract negotiation purposes",
+    "effective_note": "Title changed from 'Independent cost estimation and cost analysis' to 'Estimates for program baseline and analyses and targets for contract negotiation purposes'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "d2a685bdc14c8c46b012deea5f032aedc14c1677cc9fc467d09228e5da8d1568"
+    }
+  },
+  {
+    "legacy": "10 USC 2334",
+    "current": "10 USC 3227",
+    "title": "Guidelines and collection method for acquisition of cost data",
+    "effective_note": "Title changed from 'Independent cost estimation and cost analysis' to 'Guidelines and collection method for acquisition of cost data'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "3653b7708eed8e3150b7d2cc4695452ad6240c6eff6dfa4062825d37ba859675"
+    }
+  },
+  {
+    "legacy": "10 USC 2377",
+    "current": "10 USC 3453",
+    "title": "Preference for commercial products and commercial services",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "8c6f7507551681e3e702cd896839ad4e8b8eaf61bfc470cc3cb9c597f4943290"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3501",
+    "title": "Multiyear contracts for acquisition of property: authority; definitions",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Multiyear contracts for acquisition of property: authority; definitions'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "ad749779764fd04fc754cad068e2f2edea6005410f56a2769a9deb6a0e1e4d9c"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3502",
+    "title": "Multiyear contracts for acquisition of property: regulations",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Multiyear contracts for acquisition of property: regulations'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "c6b6ee685970b67d83a8523dc02b1b387992bc9d48abafc8d4049c5ee164bb17"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3503",
+    "title": "Multiyear contracts for acquisition of property: contract cancellation or termination",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Multiyear contracts for acquisition of property: contract cancellation or termination'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "9bbf1933d6b6f9dde1f72af89cd80ca1187b42ce7ba1063d78126a41e28bb25e"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3504",
+    "title": "Multiyear contracts for acquisition of property: participation by subcontractors, vendors, and suppliers",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Multiyear contracts for acquisition of property: participation by subcontractors, vendors, and suppliers'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "500dbf2f826ec33186bb313cbd8d4b0efe4755bf17c54406dedfcef3f72d502b"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3505",
+    "title": "Multiyear contracts for acquisition of property: protection of existing authority",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Multiyear contracts for acquisition of property: protection of existing authority'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 4,
+      "row_hash": "950785e6ff90d640dc8e849e924d8318102d7797b90320b3893fa7232a155ab5"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3506",
+    "title": "Department of defense contracts: acquisition of weapon systems",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Department of defense contracts: acquisition of weapon systems'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "ec67669159549c40c38f522f460b98b1f5ced03ac60d14d0834c219c174cf71b"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3507",
+    "title": "Department of defense contracts: defense acquisitions specifically authorized by law",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Department of defense contracts: defense acquisitions specifically authorized by law'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "db7821823b20a54706e5b8c1c3aaaf3004cfd5cb52129d38497d23b028ab2952"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3508",
+    "title": "Department of defense contracts: notice to congressional committees before taking certain actions",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Department of defense contracts: notice to congressional committees before taking certain actions'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "22998809ff622e111855bc5f79718660d714653fdad293b1afd459c5af1984c9"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3509",
+    "title": "Department of defense contracts: multiyear contracts with value in excess of $500,000,000",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Department of defense contracts: multiyear contracts with value in excess of $500,000,000'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "0994aa75c663b207fe7f1e5124fb1af985c428340b359028666085cb47d0b515"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3510",
+    "title": "Department of defense contracts: additional matters with respect to multiyear defense contracts",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Department of defense contracts: additional matters with respect to multiyear defense contracts'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "1d6b125b12a8e82d53a9fc0b2878e1cd5596b1b38c9f3ed53cc24d706e81c23e"
+    }
+  },
+  {
+    "legacy": "10 USC 2306b",
+    "current": "10 USC 3511",
+    "title": "Increased funding and reprogramming requests",
+    "effective_note": "Title changed from 'Multiyear contracts: acquisition of property' to 'Increased funding and reprogramming requests'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "9e233ac1ff5593c5007edf62b98324997936c98bca0b6eb217ca768d0c2e4dd3"
+    }
+  },
+  {
+    "legacy": "10 USC 2302a",
+    "current": "10 USC 3571",
+    "title": "Simplified acquisition threshold",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "241162ce8fe3a6361a68bf6ea4382dbcaa53b6a72a5da3e90d5e2962d945e912"
+    }
+  },
+  {
+    "legacy": "10 USC 2320",
+    "current": "10 USC 3771",
+    "title": "Rights in technical data: regulations",
+    "effective_note": "Title changed from 'Rights in technical data' to 'Rights in technical data: regulations'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "dd88bd39f129e861aa84aa318f6a7413e2a705aedd9538eae9e9f9357c9f5505"
+    }
+  },
+  {
+    "legacy": "10 USC 2320",
+    "current": "10 USC 3772",
+    "title": "Rights in technical data: provisions required in contracts",
+    "effective_note": "Title changed from 'Rights in technical data' to 'Rights in technical data: provisions required in contracts'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "dda5c97a275288b7228a4fbfdda3cca1e04da167e6f64564a60a1483092bfcf2"
+    }
+  },
+  {
+    "legacy": "10 USC 2320",
+    "current": "10 USC 3774",
+    "title": "Major weapon systems and subsystems: long-term technical data needs",
+    "effective_note": "Title changed from 'Rights in technical data' to 'Major weapon systems and subsystems: long-term technical data needs'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 5,
+      "row_hash": "540402e3287b73361d86abd171a9eeb906b0e442ca704d6a037828bd8d119286"
+    }
+  },
+  {
+    "legacy": "10 USC 2368",
+    "current": "10 USC 4146",
+    "title": "Centers for Science, Technology, and Engineering Partnership",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "cefb8594003e10a3707b6942799698e304921647b1f6835ea15a07ecd25eade7"
+    }
+  },
+  {
+    "legacy": "10 USC 2399",
+    "current": "10 USC 4171",
+    "title": "Operational test and evaluation of defense acquisition programs",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "eb11bf24e87cece869b205e9ee719faaf85dd9dcf728d5cc949049c0ebf0028f"
+    }
+  },
+  {
+    "legacy": "10 USC 2366",
+    "current": "10 USC 4172",
+    "title": "Major systems and munitions programs: survivability testing and lethality testing required before full-scale production",
+    "effective_note": "Title changed from 'Major systems and munitions programs: survivability testing and lethality testing required before full- scale production' to 'Major systems and munitions programs: survivability testing and lethality testing required before full-scale production'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "a4c5e84a268fedeaf360432800ec4764e25e44a725c060d81d72bf96da8711ec"
+    }
+  },
+  {
+    "legacy": "10 USC 196",
+    "current": "10 USC 4173",
+    "title": "Test and Evaluation",
+    "effective_note": "Title changed from 'Department of Defense Test Resource Management Center' to 'Test and Evaluation'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "8a4ba665385cf819e272e2c4f643b94f44a2b07071b2bcd263233eed79a4eb00"
+    }
+  },
+  {
+    "legacy": "10 USC 2430",
+    "current": "10 USC 4201",
+    "title": "Major defense acquisition programs: definition; exceptions",
+    "effective_note": "Title changed from 'Major defense acquisition program defined' to 'Major defense acquisition programs: definition; exceptions'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "d05538271e9b2214898bcded2f0191215f8918909572f03dd67ef2d2840eb3e5"
+    }
+  },
+  {
+    "legacy": "10 USC 2430",
+    "current": "10 USC 4202",
+    "title": "Authority to increase definitional threshold amounts: major defense acquisition programs; major systems",
+    "effective_note": "Title changed from 'Major defense acquisition program defined' to 'Authority to increase definitional threshold amounts: major defense acquisition programs; major systems'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "544edb3af59c584a6f88a8c534d3be30995967a8d082bd0e2276a436a7002cfd"
+    }
+  },
+  {
+    "legacy": "10 USC 2302d",
+    "current": "10 USC 4202(b)",
+    "title": "Authority to increase definitional threshold amounts: major defense acquisition programs; major systems",
+    "effective_note": "Title changed from 'Major system: definitional threshold amounts' to 'Authority to increase definitional threshold amounts: major defense acquisition programs; major systems'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "78c712158217f4508e6d3d22e7caedf69093fd6b0ca549034dc71ad1b48acf25"
+    }
+  },
+  {
+    "legacy": "10 USC 2430a",
+    "current": "10 USC 4203",
+    "title": "Major subprograms",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "636fd3d2238f37524ab854185c5e27057d9abbccdc101da810ed75506cc8e2ae"
+    }
+  },
+  {
+    "legacy": "10 USC 2430",
+    "current": "10 USC 4204",
+    "title": "Milestone decision authority",
+    "effective_note": "Title changed from 'Major defense acquisition program defined' to 'Milestone decision authority'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "80c53d6afe52478ea76ea899b5e92dbc9d239a3257cfef0005e50c708a41da41"
+    }
+  },
+  {
+    "legacy": "10 USC 2431",
+    "current": "10 USC 4205",
+    "title": "Weapon systems for which procurement funding requested in budget:",
+    "effective_note": "Title changed from 'Weapons development and procurement schedules' to 'Weapon systems for which procurement funding requested in budget:'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 6,
+      "row_hash": "175aff6184dd35aec4bb016eff56a1d7949ba66a30d446149ef97e8a686c0ee7"
+    }
+  },
+  {
+    "legacy": "10 USC 2431a",
+    "current": "10 USC 4211",
+    "title": "Acquisition strategy",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 7,
+      "row_hash": "51fdcf1aaa2e8ec4ef24f3b9c2b5d86af4b6d415d25ed5adbf47a41eb56078ba"
+    }
+  },
+  {
+    "legacy": "10 USC 2440",
+    "current": "10 USC 4211",
+    "title": "Acquisition strategy",
+    "effective_note": "Title changed from 'National technology and industrial base plans, policy, and guidance' to 'Acquisition strategy'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 7,
+      "row_hash": "89c49c18743ccd353d6d9739c6f261965341a58442508e915658467f7d37c352"
+    }
+  },
+  {
+    "legacy": "10 USC 2431b",
+    "current": "10 USC 4212",
+    "title": "Risk management and mitigation in major defense acquisition programs and major systems",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 7,
+      "row_hash": "d897183e7a30d728c1bd0f09d4e33c2e9794ad769b77c501d1c5763eac792312"
+    }
+  },
+  {
+    "legacy": "10 USC 2435",
+    "current": "10 USC 4214",
+    "title": "Baseline description",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 7,
+      "row_hash": "dec6c5f1d3a89df8b844022c3c95cf927721f4005bd1cb465d7b91f0ddac47c5"
+    }
+  },
+  {
+    "legacy": "10 USC 2400",
+    "current": "10 USC 4231",
+    "title": "Major systems: determination of quantity for low-rate initial production",
+    "effective_note": "Title changed from 'Low-rate initial production of new systems' to 'Major systems: determination of quantity for low-rate initial production'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 7,
+      "row_hash": "17cef80a50cce35cf669d3a9307d027dbf1120c5a542e13bac951d16c50b72a1"
+    }
+  },
+  {
+    "legacy": "10 USC 2366a",
+    "current": "10 USC 4251",
+    "title": "Major defense acquisition programs: determination required before Milestone A approval",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 7,
+      "row_hash": "ce9bbf47416c2fe5a977e62be78dc811ba7e3be2b5ebf61befe6977ec21444f1"
+    }
+  },
+  {
+    "legacy": "10 USC 2366b",
+    "current": "10 USC 4252",
+    "title": "Major defense acquisition programs: certification required before Milestone B approval",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 7,
+      "row_hash": "e1925907aa78e1d67a180bfbece4169e3b2bc5175101ae4086f9ca110c942f16"
+    }
+  },
+  {
+    "legacy": "10 USC 2366c",
+    "current": "10 USC 4253",
+    "title": "Major defense acquisition programs: submissions to Congress on Milestone C",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 7,
+      "row_hash": "4791396adf44415dc04c0af0f208591124072ab9e221c7bf8fbb80535cad0cfd"
+    }
+  },
+  {
+    "legacy": "10 USC 2448a",
+    "current": "10 USC 4271",
+    "title": "Program cost, fielding, and performance goals in planning major defense acquisition programs",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "ef8c1e397bf7ae062bb9b94341c99eddfe827c6ed130040294877fb829aa142c"
+    }
+  },
+  {
+    "legacy": "10 USC 2448b",
+    "current": "10 USC 4272",
+    "title": "Independent technical risk assessments",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "6c9f128b05aefde8a14ff6e99bcb2ad54fa04f57b9f4efa22ac6e63a4d9b4b44"
+    }
+  },
+  {
+    "legacy": "10 USC 2437",
+    "current": "10 USC 4321",
+    "title": "Development of major defense acquisition programs: sustainment of system to be replaced",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "bbaa742f71316a11cec92e392d995146d93f02a5e01d056a65012fc66516031f"
+    }
+  },
+  {
+    "legacy": "10 USC 2441",
+    "current": "10 USC 4323",
+    "title": "Sustainment reviews",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "319d599844b46d69948e08243a82549cb62755b696fef1c87d3671583c1aa96a"
+    }
+  },
+  {
+    "legacy": "10 USC 2337",
+    "current": "10 USC 4324",
+    "title": "Life-cycle management and product support",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "922be7191ef382c4fe76473341d726e4df32ca2ea3ffff7e4246265c500a539d"
+    }
+  },
+  {
+    "legacy": "10 USC 2337a",
+    "current": "10 USC 4325",
+    "title": "Major weapon systems: assessment, management, and control of operating and support costs",
+    "effective_note": "Title changed from 'Assessment, management, and control of operating and support costs for major weapon systems' to 'Major weapon systems: assessment, management, and control of operating and support costs'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "58f26866f02bf673c4ba681b65e29a5afb69e57bc5e279f84045e6ebfd38b93a"
+    }
+  },
+  {
+    "legacy": "10 USC 2443",
+    "current": "10 USC 4328",
+    "title": "Weapon system design: sustainment factors",
+    "effective_note": "Title changed from 'Sustainment factors in weapon system design' to 'Weapon system design: sustainment factors'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "4fff8c595a52e9d9f6b69fb9f6b8828716d4b1a7ce1c95d2c681140230215dac"
+    }
+  },
+  {
+    "legacy": "10 USC 2432",
+    "current": "10 USC 4351",
+    "title": "Selected acquisition reports: definitions",
+    "effective_note": "Title changed from 'Selected Acquisition Reports' to 'Selected acquisition reports: definitions'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "684e6e966e5747dfdf49651cae6bc1c2a39c048d8239fc1ae8e3314e8aee4b3b"
+    }
+  },
+  {
+    "legacy": "10 USC 2432",
+    "current": "10 USC 4352",
+    "title": "Selected acquisition reports: requirement for quarterly reports",
+    "effective_note": "Title changed from 'Selected Acquisition Reports' to 'Selected acquisition reports: requirement for quarterly reports'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "66cc5f09c18b4a94fb578d246b429c6d4351353480116ee095fca012546b0157"
+    }
+  },
+  {
+    "legacy": "10 USC 2432",
+    "current": "10 USC 4353",
+    "title": "Selected acquisition reports for 1st quarter of a fiscal year: comprehensive annual report",
+    "effective_note": "Title changed from 'Selected Acquisition Reports' to 'Selected acquisition reports for 1st quarter of a fiscal year: comprehensive annual report'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 8,
+      "row_hash": "68a339a81ae7e6948d9fc778155bc8fb2f72c4847fbe3640ec3f2f5916458a47"
+    }
+  },
+  {
+    "legacy": "10 USC 2432",
+    "current": "10 USC 4354",
+    "title": "Selected acquisition reports for 2d, 3d, and 4th quarters",
+    "effective_note": "Title changed from 'Selected Acquisition Reports' to 'Selected acquisition reports for 2d, 3d, and 4th quarters'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 9,
+      "row_hash": "ed9ba94090113122897982c7b8d7ec09cf0b28cb79c6536f6264439a173285c9"
+    }
+  },
+  {
+    "legacy": "10 USC 2432",
+    "current": "10 USC 4355",
+    "title": "Selected acquisition reports: quarterly SAR report content",
+    "effective_note": "Title changed from 'Selected Acquisition Reports' to 'Selected acquisition reports: quarterly SAR report content'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 9,
+      "row_hash": "f377e63bb631e01a92a6dec121210d86b91782a04b4a3d2b69ed5b07f215a3a9"
+    }
+  },
+  {
+    "legacy": "10 USC 2433",
+    "current": "10 USC 4371",
+    "title": "Cost growth definitions; applicability of reporting requirements; constant base year dollars",
+    "effective_note": "Title changed from 'Unit Cost Reports' to 'Cost growth definitions; applicability of reporting requirements; constant base year dollars'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 9,
+      "row_hash": "41ca982f88021a9796be2e8b6ab1eb6be739372a40fd370ff9411debe9e5f026"
+    }
+  },
+  {
+    "legacy": "10 USC 2433",
+    "current": "10 USC 4372",
+    "title": "Unit cost reports: quarterly report from program manager to service acquisition executive",
+    "effective_note": "Title changed from 'Unit Cost Reports' to 'Unit cost reports: quarterly report from program manager to service acquisition executive'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 9,
+      "row_hash": "99846d6c9325efa75425c594c000e645cbbbcb0e903701aaae404293dbff3238"
+    }
+  },
+  {
+    "legacy": "10 USC 2433",
+    "current": "10 USC 4373",
+    "title": "Unit cost reports: immediate report from program manager to service acquisition executive upon breach of significant cost growth threshold",
+    "effective_note": "Title changed from 'Unit Cost Reports' to 'Unit cost reports: immediate report from program manager to service acquisition executive upon breach of significant cost growth threshold'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 9,
+      "row_hash": "b45c22ed4d424812150e4e1984307e6fd588b222b71019df95179a3fb51687d7"
+    }
+  },
+  {
+    "legacy": "10 USC 2433",
+    "current": "10 USC 4374",
+    "title": "Unit cost reports: determinations by service acquisition executive and secretary concerned of breach of significant cost growth threshold or critical cost growth threshold; reports to Congress",
+    "effective_note": "Title changed from 'Unit Cost Reports' to 'Unit cost reports: determinations by service acquisition executive and secretary concerned of breach of significant cost growth threshold or critical cost growth threshold; reports to Congress'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 9,
+      "row_hash": "ddd91fca961c82f0423e1b606ab73adfece5cd0806fd4c2b9265c9b4beb9d101"
+    }
+  },
+  {
+    "legacy": "10 USC 2433",
+    "current": "10 USC 4375",
+    "title": "Breach of significant cost growth threshold or critical cost growth threshold: required action",
+    "effective_note": "Title changed from 'Unit Cost Reports' to 'Breach of significant cost growth threshold or critical cost growth threshold: required action'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 9,
+      "row_hash": "737d5860b1a3664032d818ee9b293f02cd9afa5e1c92572b33907034fcb05416"
+    }
+  },
+  {
+    "legacy": "10 USC 2433a",
+    "current": "10 USC 4376",
+    "title": "Breach of critical cost growth threshold: reassessment of program;",
+    "effective_note": "Title changed from 'Critical cost growth in major defense acquisition programs' to 'Breach of critical cost growth threshold: reassessment of program;'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 9,
+      "row_hash": "e40b332cd75121de424c224b5d731595fbd0fcbff23320a3cf31a55c23d32838"
+    }
+  },
+  {
+    "legacy": "10 USC 2433a",
+    "current": "10 USC 4377",
+    "title": "Breach of critical cost growth threshold: actions if program not terminated",
+    "effective_note": "Title changed from 'Critical cost growth in major defense acquisition programs' to 'Breach of critical cost growth threshold: actions if program not terminated'.",
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 10,
+      "row_hash": "2233252a57805f63719dea29e86f27ceb183ff2eb999b69889e0a54c9f3a259e"
+    }
+  },
+  {
+    "legacy": "10 USC 2446a",
+    "current": "10 USC 4401",
+    "title": "Requirement for modular open system approach in major defense acquisition programs; definitions",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 10,
+      "row_hash": "f59e8180e631455d1c4a6f0267b893796ea49f81782a3bafb5a1bb283d8af326"
+    }
+  },
+  {
+    "legacy": "10 USC 2446b",
+    "current": "10 USC 4402",
+    "title": "Requirement to address modular open system approach in program capabilities development and acquisition weapon system design",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 10,
+      "row_hash": "16079116bd6ef00abb1c8f4efbcf11441c3c8b36f49b8fadac12ebbc7322e5de"
+    }
+  },
+  {
+    "legacy": "10 USC 2446c",
+    "current": "10 USC 4403",
+    "title": "Requirements relating to availability of major system interfaces and support for modular open system approach",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 10,
+      "row_hash": "b3d5bbc8be09de6b9a55bc38b6054c5ab84858ca187c46a45eac5618952d5664"
+    }
+  },
+  {
+    "legacy": "10 USC 2330",
+    "current": "10 USC 4501",
+    "title": "Procurement of contract services: management structure",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 10,
+      "row_hash": "d4dda49f19edd1cc306c856931e50b4f1326e3d00788692795e0b21c0c7ae33a"
+    }
+  },
+  {
+    "legacy": "10 USC 2330a",
+    "current": "10 USC 4505",
+    "title": "Procurement of services: tracking of purchases",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 10,
+      "row_hash": "ba3965ec82bbf8d6dfa6be81a3a76182c5b79074aa3bdc38473af290839ddb3e"
+    }
+  },
+  {
+    "legacy": "10 USC 2383",
+    "current": "10 USC 4508",
+    "title": "Contractor performance of acquisition functions closely associated with inherently governmental functions",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 10,
+      "row_hash": "f765e58a2123d17b46772d2ba7469ddc92b528329e4f4db6aee1058d5a139de7"
+    }
+  },
+  {
+    "legacy": "10 USC 2223a",
+    "current": "10 USC 4571",
+    "title": "Information technology acquisition planning and oversight requirements",
+    "effective_note": null,
+    "provenance": {
+      "source_url": "https://www.waru.edu/aafdid/title-10-changes",
+      "pdf_page": 11,
+      "row_hash": "4f6bc87230b5fd935b0078ee3efeb92aa5e99d29d76a60c85c629a20641cdbb0"
+    }
+  }
+]

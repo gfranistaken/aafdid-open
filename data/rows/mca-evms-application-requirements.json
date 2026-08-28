@@ -1,0 +1,50 @@
+{
+  "slug": "mca-evms-application-requirements",
+  "url": "https://www.waru.edu/aafdid/EVMS-Application-Requirements",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "mca-evms-application-requirements",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "contract_value": "< $20M",
+            "applicability": "EVMS not required; may be applied at PM discretion based on risk to the Government",
+            "notes": "Requires business case analysis and MDA approval.",
+            "source": "Part 7 of Office of Management and Budget Circular A- 11 FAR 52.234-4, FAR subpart, 34.2 DFARS 234.201 DoDI 5000.85, Para. 3C.3.c.(3)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "9e0c44457df1bee8ab9ef90eb7a121a57c209b1615eab855769457cc8e9484f3"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "contract_value": "≥ $20M &<$100M",
+            "applicability": "EVMS Required; Contractor is required to have an EVMS that complies with the guidelines in EIA-748.*",
+            "notes": "The Government reserves the right to review a contractor’s EVMS when deemed necessary to verify compliance.",
+            "source": "Part 7 of Office of Management and Budget Circular A- 11 FAR 52.234-4, FAR subpart, 34.2 DFARS 234.201 DoDI 5000.85, Para. 3C.3.c.(3)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "6566ec914f774e8559457d73a64f8970a948bc03e4e107d0bc4dd0e0e202a508"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "contract_value": "≥ $100M",
+            "applicability": "EVMS Required; Contractor is required to have an EVMS that has been determined to be in compliance with the guidelines in EIA-748.*",
+            "notes": "The Contractor will provide access to all pertinent records and data requested by the Contracting Officer or duly authorized representative as necessary to permit initial and ongoing Government compliance reviews to ensure that the EVMS complies, and continues to comply, with the guidelines in EIA-748.*",
+            "source": "Part 7 of Office of Management and Budget Circular A- 11 FAR 52.234-4, FAR subpart, 34.2 DFARS 234.201 DoDI 5000.85, Para. 3C.3.c.(3)"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "d337193321f387456924f357fcf04e12ab7de21910d467b90c9b6ce6508b4497"
+        }
+      ]
+    }
+  ]
+}

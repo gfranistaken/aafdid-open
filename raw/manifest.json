@@ -1,0 +1,389 @@
+{
+  "_meta": {
+    "description": "Provenance manifest for every source URL in scope. Written by tools/fetch_source.py; seeded manually after sandbox probes returned HTTP 403 for all waru.edu / dau.edu hosts.",
+    "note": "sha256 and saved_to are null until a body is actually stored. No fact in data/ may cite a manifest entry whose sha256 is null.",
+    "environment": "sandbox fetcher (non-browser client)",
+    "probe_summary": {
+      "https://www.waru.edu/aafdid": "HTTP 403 Forbidden",
+      "https://waru.edu/aafdid": "HTTP 403 Forbidden",
+      "https://www.dau.edu/aafdid": "HTTP 403 Forbidden",
+      "https://aaf.dau.edu/aaf/mca/": "HTTP 403 Forbidden",
+      "control: https://example.com": "HTTP 200 OK"
+    }
+  },
+  "entries": [
+    {
+      "slug": "aafdid-home",
+      "url": "https://www.waru.edu/aafdid",
+      "timestamp": null,
+      "status": "fetch_failed",
+      "http_status": 403,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "title-10-overview",
+      "url": "https://www.waru.edu/aafdid/title-10-overview",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network",
+      "reason": "environment-blocked; see probe_summary"
+    },
+    {
+      "slug": "title-10-changes",
+      "url": "https://www.waru.edu/aafdid/title-10-changes",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "e4e7b9e4ba91f40d453997b315fa493b0689aecdcb51ebfaf9c515129c00992f",
+      "saved_to": "aafdid-raw/title10_crosswalk.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "aafdid-background",
+      "url": "https://www.waru.edu/aafdid/aafdid-background",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "air-overview",
+      "url": "https://www.waru.edu/aafdid/AIR-Overview",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "whats-new",
+      "url": "https://www.waru.edu/aafdid/Whats-New",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "uca-overview",
+      "url": "https://www.waru.edu/aafdid/uca",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "uca-unique-information-requirements",
+      "url": "https://www.waru.edu/aafdid/UCA-Unique-Information-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "c65f9be1e3511cf223da2fc0a753a1a42449a204db351346970d2e06fb824538",
+      "saved_to": "aafdid-raw/uca.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mta-overview",
+      "url": "https://www.waru.edu/aafdid/mta",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "mta-statutory-regulatory-requirements",
+      "url": "https://www.waru.edu/aafdid/MTA-Statutory-Regulatory-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "310dae5096c5a0e796704db9ea52f2ad916053327522cd1e2496d627e5fe061e",
+      "saved_to": "aafdid-raw/mta.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mta-program-information-requirements",
+      "url": "https://www.waru.edu/aafdid/MTA-Program-Information-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "e161117dd1c8194a5c13a6407f83e555b6066c9cf4d21ceb202aa2f00d314948",
+      "saved_to": "aafdid-raw/mta_program_info.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-overview",
+      "url": "https://www.waru.edu/aafdid/mca",
+      "timestamp": null,
+      "status": "fetch_failed",
+      "http_status": 403,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "mca-milestone-phase-info-reqs",
+      "url": "https://www.waru.edu/aafdid/Milestone-and-Phase-Information-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "1f9cbde4aacbe0268445ea15ad8d5e4f0ce23ecfacbfdb05fa9b02aafc4a22b4",
+      "saved_to": "aafdid-raw/mca_milestone_phase.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-recurring-reporting-requirements",
+      "url": "https://www.waru.edu/aafdid/Recurring-Reporting-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "0d24f922a0e2c15f647e4fd6b41df837764d3177c320e3378c2517af0aafbeb9",
+      "saved_to": "aafdid-raw/mca_recurring.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-exceptions-waivers-alternative",
+      "url": "https://www.waru.edu/aafdid/Exceptions-Waivers-and-Alternative-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "a25077fba13cdc910ed1bf96e20b067973bab29d78e673aab8492577c0e152a4",
+      "saved_to": "aafdid-raw/mca_exceptions.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-acquisition-program-baselines",
+      "url": "https://www.waru.edu/aafdid/Acquisition-Program-Baselines",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "e37b287fb3eb11ee50ea7f64ae16fee854194eb33bb265b252ac3e33caf2c716",
+      "saved_to": "aafdid-raw/mca_apb.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-statutory-program-breach-definitions",
+      "url": "https://www.waru.edu/aafdid/Statutory-Program-Breach-Definitions",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "a25421d5524ac6095edf21196f4ef7782b1608b79bf089798c246688f268e6b7",
+      "saved_to": "aafdid-raw/mca_breach.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-cost-data-reporting-requirements",
+      "url": "https://www.waru.edu/aafdid/Cost-Data-Reporting-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "985c5190be018e81ccd4c03f725c221637384fc674d1382b1596801f9829e69d",
+      "saved_to": "aafdid-raw/mca_csdr.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-evms-application-requirements",
+      "url": "https://www.waru.edu/aafdid/EVMS-Application-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "bf4e6c7398178f9f52fa3edb160a347dc8ca590b2c079d6f325298eb215a822f",
+      "saved_to": "aafdid-raw/mca_evms_application.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-evms-reporting-requirements",
+      "url": "https://www.waru.edu/aafdid/EVMS-Reporting-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "0299ea09647d8bd58cfa3a1b2434dfd800b8f6de7b9848e08a2eea0468b33e8f",
+      "saved_to": "aafdid-raw/mca_evms_reporting.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "mca-cca-compliance",
+      "url": "https://www.waru.edu/aafdid/CCA-Compliance",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "7bd3c5798b0294a2646d226c6607930655fe746cd75442dc8abb894628af380f",
+      "saved_to": "aafdid-raw/mca_cca.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "swa-overview",
+      "url": "https://www.waru.edu/aafdid/swa",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "f6ac8042fdf72759651673339f34dd497f0e4a0c38bf29d3f1174d72592a613c",
+      "saved_to": "aafdid-raw/swa_overview.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "swa-application-embedded-sw-info-reqs",
+      "url": "https://www.waru.edu/aafdid/SWA-Application-and-Embedded-SW-Information-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "e5858a359a5cccf6995ba3271092e5f596f17f9dc729d5cf0bfa9e6696172c4f",
+      "saved_to": "aafdid-raw/swa.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "swa-clinger-cohen-act-compliance",
+      "url": "https://www.waru.edu/aafdid/SWA-Clinger-Cohen-Act-Compliance",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "22228bf276b708c91f6c5e6b5d7d438f6aad94f49a452d2c55622866a232aa8d",
+      "saved_to": "aafdid-raw/swa_cca.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "dbs-overview",
+      "url": "https://www.waru.edu/aafdid/dbs",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "dbs-statutory-requirements",
+      "url": "https://www.waru.edu/aafdid/DBS-Statutory-Requirements",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "64be1bb9ad230191460e54e3ab5fb1a56a17f6260c18aed1014491f11c5d25a8",
+      "saved_to": "aafdid-raw/dbs.json",
+      "retrieval_mode": "browser_print_to_pdf"
+    },
+    {
+      "slug": "aos-overview",
+      "url": "https://www.waru.edu/aafdid/aos",
+      "timestamp": "2026-08-28T04:40:04+00:00",
+      "status": "fetched",
+      "http_status": null,
+      "sha256": "09f8a99417dd8552cee139f1f0b2d0de9f190cbb4313bb78620f61072b59fcd5",
+      "saved_to": "aafdid-raw/aos_overview.json",
+      "retrieval_mode": "browser_print_to_pdf",
+      "note": "Requirement table reported 'Coming soon.' requirements_status: not_yet_published."
+    },
+    {
+      "slug": "aos-resources-link-target",
+      "url": "https://aaf.dau.edu/aos/resources",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "xslx-mca-milestone-phase",
+      "url": "https://www.waru.edu/sites/default/files/2025-01/AAFDID%20-%20Milestone%20and%20Phase%20Information%20Requirements.xlsx",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network",
+      "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "slug": "xlsx-mca-recurring-reports",
+      "url": "https://www.waru.edu/sites/default/files/2025-01/AAFDID%20-%20Recurring%20Program%20Reports.xlsx",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "xlsx-mca-exceptions-waivers",
+      "url": "https://www.waru.edu/sites/default/files/2025-01/AAFDID%20-%20Exceptions%2C%20Waivers%2C%20and%20Alternative%20Management%20and%20Reporting%20Requirements.xlsx",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "aaf-uca",
+      "url": "https://aaf.dau.edu/aaf/uca/",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "aaf-mta",
+      "url": "https://aaf.dau.edu/aaf/mta/",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "aaf-mca",
+      "url": "https://aaf.dau.edu/aaf/mca/",
+      "timestamp": null,
+      "status": "fetch_failed",
+      "http_status": 403,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "aaf-software",
+      "url": "https://aaf.dau.edu/aaf/software/",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "aaf-dbs",
+      "url": "https://aaf.dau.edu/aaf/dbs/",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    },
+    {
+      "slug": "aaf-services",
+      "url": "https://aaf.dau.edu/aaf/services/",
+      "timestamp": null,
+      "status": "not_attempted",
+      "http_status": null,
+      "sha256": null,
+      "saved_to": null,
+      "retrieval_mode": "network"
+    }
+  ]
+}

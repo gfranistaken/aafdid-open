@@ -1,0 +1,68 @@
+{
+  "slug": "mca-recurring-reporting-requirements",
+  "url": "https://www.waru.edu/aafdid/Recurring-Reporting-Requirements",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "mca-recurring-reporting-requirements",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "name": "Defense Acquisition Executive Summary (DAES)",
+            "mdap": "",
+            "acat_ii": "",
+            "acat_iii_or_below": "",
+            "due": "For MDAPs, quarterly after initial Modernized Selected Acquisition Report (MSAR) submission. Active programs that are 75 percent or more delivered through the production phase (or 75 percent expended if RDT&E only) will submit only a Unit Cost Reporting DAES pursuant to 10 U.S.C. 4371, 4372, 4373, 4374, and 4375. For MDAPs, the DAES reporting requirement ceases after a termination MSAR is submitted (90 percent of items delivered or 90 percent of funds are expended).",
+            "source": "DoDI 5000.85",
+            "type": "Regulatory",
+            "procedure": "Program Manager"
+          },
+          "notes": [
+            "Regulatory. Programs are required to begin input of required data into Defense Acquisition Visibility Environment (DAVE) and the Acquisition Information Repository (AIR) upon submission of the Program Objective Memorandum (POM) or Budget Estimate Submission (BES) that first identifies the program."
+          ],
+          "note_captured": true,
+          "row_hash": "b21eae1f54c8fc461354c82cf2d93707a7da731907f274bfd5a1ba3d29f02547"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "name": "MODERNIZED SELECTED ACQUISITION REPORT (MSAR)",
+            "mdap": "",
+            "acat_ii": "",
+            "acat_iii_or_below": "",
+            "due": "Program initiation (normally Milestone B except for some ship programs) or MDAP designation. Annually (as of December) for all programs and quarterly (as of March, June, and September) on an exception basis when there is: 1. A 6-month or more schedule slip in the current estimate since the prior MSAR; or 2. A unit cost increase of 15 percent or more to the current APB objective or 30 percent or more to the original APB objective. MSAR reporting requirement ceases after 90 percent of items are delivered or 90 percent of planned expenditures under the program or subprogram have been made.",
+            "source": "10 U.S.C. 4351 - 4355 10 U.S.C. 4371 - 4375 10 U.S.C. 4201 10 U.S.C. 4202 10 U.S.C. 4204",
+            "type": "Statutory",
+            "procedure": "Submitted by PM to CAE, USD(A&S) Submitted by USD(A&S) to Congress"
+          },
+          "notes": [
+            "ACAT REQUIREMENT DUE SOURCE TYPE REQUIREMENT PROCEDURE MDAP II ≤III STATUTORY. Provides the status of total program cost, schedule, and performance to Congress; provides program unit cost and unit cost breach information for a specific program. The first MSAR after the MDA's 10 U.S.C. 4252 CERTIFICATION AND DETERMINATION (a row in the Milestone and Phase Information Requirements Table) will include the certification and determination. For each MDAP that receives Milestone B approval after January 1, 2019, include a brief summary description of the key elements of the modular open systems approach or, if a modular open systems approach was not used, the rationale for not using such an approach. Every MSAR must include certification by the Secretary of the Military Department and the Chief of the armed force that program requirements are stable and funding is adequate to meet program cost, schedule, and performance objectives, and the Secretary and Chief must identify and report in the MSAR any increased program risk since the last report."
+          ],
+          "note_captured": true,
+          "row_hash": "314077dc731619d7413ce7ce23d0ee341745a4479b0fc834ad4d71d3a14ed03e"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "name": "UNIT COST REPORT (UCR)",
+            "mdap": "",
+            "acat_ii": "",
+            "acat_iii_or_below": "",
+            "due": "Quarterly after initial MSAR submission. Unit Cost Reporting ceases after a termination MSAR is submitted (90 percent of items delivered or 90 percent of funds are expended).",
+            "source": "10 U.S.C. 4371 - 4375",
+            "type": "Statutory",
+            "procedure": "PM; CAE, USD(A&S) (see Note, this row)"
+          },
+          "notes": [
+            "STATUTORY. Reported via the DAES submission process. The PM provides the report quarterly to USD(A&S) for the 3 quarters excluding the quarter with the annual MSAR submission. The USD(A&S) provides the report to Congress annually (included in MSAR submission)."
+          ],
+          "note_captured": true,
+          "row_hash": "2c407edbac88d64e54ebb745b68eaea0dde25fe26dec0a6011dd576a39cd6a2b"
+        }
+      ]
+    }
+  ]
+}

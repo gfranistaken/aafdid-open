@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/aafdid-open/schema/event.schema.json",
+  "title": "AAFDID lifecycle event",
+  "type": "object",
+  "required": ["id", "pathway_id", "kind", "name", "sequence", "description", "decision_authority"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9_]+)+$", "examples": ["mca.ms_b", "mta.rp.initiation", "recurring.annual"]},
+    "pathway_id": {"enum": ["uca", "mta", "mca", "swa", "dbs", "aos"]},
+    "kind": {"enum": ["milestone", "decision_point", "phase_entry", "phase_exit", "recurring", "conditional"]},
+    "name": {"type": "string", "minLength": 1},
+    "sequence": {"type": "integer", "minimum": 0},
+    "description": {"type": "string", "minLength": 1},
+    "decision_authority": {"type": ["string", "null"], "description": "Verbatim from source where given; null if unstated."}
+  }
+}

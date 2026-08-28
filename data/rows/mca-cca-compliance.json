@@ -1,0 +1,124 @@
+{
+  "slug": "mca-cca-compliance",
+  "url": "https://www.waru.edu/aafdid/CCA-Compliance",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "mca-cca-compliance",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "action": "1. Determine that the acquisition supports core, 3 priority functions of the DoD.",
+            "documentation": "ICD, Information Systems (IS) ICD, or urgent need requirements documents"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "3e7daf1c4ed570145d8f26ec998da656f943741a2a0e13c680980c7b3e01cfb2"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "action": "2. Establish outcome-based performance measures 3, 4 linked to strategic goals.",
+            "documentation": "7 ICD, IS ICD, CDD, AoA, APB"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "55306b64798497a553f5843d595556e41b47960172f8f35fad49b0ced595c4b5"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "action": "3. Redesign the processes that the system supports to reduce costs, improve effectiveness and maximize 3, 4 the use of commercial off-the-shelf technology.",
+            "documentation": "ICD, IS ICD, Concept of Operations, AoA, Business Process Reengineering"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "02e40040152fc71de17f7a5800201d1b5df81fa4de2a5b7aa50070f640e01e05"
+        },
+        {
+          "row_index": 3,
+          "cells": {
+            "action": "4. Determine that no private sector or government 4, 5 source can better support the function.",
+            "documentation": "Acquisition Strategy, AoA"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "d5f4aaeb7ae44294a5b02dcdbad8930baa25ea358ee2c8df1ba0f1e492b5b15d"
+        },
+        {
+          "row_index": 4,
+          "cells": {
+            "action": "4, 5 5. Conduct an analysis of alternatives.",
+            "documentation": "AoA"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "a53abf988ccad1489a5a6745da95a5a4bdcb98dcddbd3b3858876294a52e1810"
+        },
+        {
+          "row_index": 5,
+          "cells": {
+            "action": "6. Conduct an economic analysis that includes a calculation of the return on investment; or for non-AIS",
+            "documentation": "Component Cost Estimate, Component Cost Position"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "051c85cea96a617c5228e1f43de30d4f021dc436733df7a25c54f1364a47173d"
+        },
+        {
+          "row_index": 6,
+          "cells": {
+            "action": "7. Develop clearly established measures and 4 accountability for program progress.",
+            "documentation": "Acquisition Strategy, APB 7 TEMP 7 ,"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "5e690d441e0e0c3c83dcfae8fa59a23664c4fba1378da67fe4f8afcd431021a6"
+        },
+        {
+          "row_index": 7,
+          "cells": {
+            "action": "8. Ensure that the acquisition is consistent with the DoD Information Enterprise policies and architecture, 4 as described in DoDI 5000.82 .",
+            "documentation": "CDD NR-KPP, ISP, Applicable JIE Reference Architectures"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "b0db9999fa352ee5f5d20b0520c803b491b087cf374270bae6768bf1be8b5865"
+        },
+        {
+          "row_index": 8,
+          "cells": {
+            "action": "9. Ensure that the program has a Cybersecurity Strategy that is consistent with DoD policies, standards and architectures, to include relevant 4 standards.",
+            "documentation": "Cybersecurity Strategy, Program Protection Plan, Risk Management Framework Security Plan"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "0bd91df215192433bcc55aef97d36129c7d2bc8d73e2954060c111ec7c47a9d1"
+        },
+        {
+          "row_index": 9,
+          "cells": {
+            "action": "10. Ensure, to the maximum extent practicable, (2) modular contracting has been used, and the program is being implemented in phased, successive increments, each of which meets part of the mission need and delivers measurable benefit, independent 4 of future increments.",
+            "documentation": "Acquisition Strategy"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "3b27690643d1b50259c2a391fba20a9427838abc96b932517abca85bd736f5e2"
+        },
+        {
+          "row_index": 10,
+          "cells": {
+            "action": "11. Register Mission-Critical and Mission-Essential 4, 6 systems with the DoD CIO.",
+            "documentation": "DoD Information Technology Portfolio Repository"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "895ae34b263b10fd1b0fca8ffb1fb73d16ce3589590ce37e40fcfac214a353b3"
+        }
+      ]
+    }
+  ]
+}

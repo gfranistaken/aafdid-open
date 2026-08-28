@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/aafdid-open/schema/requirement.schema.json",
+  "title": "AAFDID requirement",
+  "type": "object",
+  "required": [
+    "id", "name", "pathway_ids", "authority_type", "tailorable", "waiver_authority",
+    "events", "applicability", "applicability_prose", "threshold_note", "approver",
+    "recipients", "source_ids", "source_excerpt", "notes", "plain_language_summary", "provenance"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^req\\.[a-z0-9_.-]+$"},
+    "name": {"type": "string", "minLength": 1},
+    "pathway_ids": {"type": "array", "minItems": 1, "items": {"enum": ["uca", "mta", "mca", "swa", "dbs", "aos"]}},
+    "authority_type": {"enum": ["statutory", "regulatory", "mixed", "unspecified"], "description": "'mixed' when the source table itself marks the row as carrying both statutory and regulatory content (e.g. some sub-elements statutory, others regulatory) rather than a single authority; 'unspecified' when the fetched page does not state an authority type at all. Both are logged in data/DATASET_CARD.md."},
+    "tailorable": {"type": ["boolean", "null"], "description": "null when source is silent; statutory items are never true."},
+    "waiver_authority": {"type": ["string", "null"], "description": "Who can waive/alter, verbatim or null."},
+    "events": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9_]+)+$"}, "description": "Event ids at which this requirement applies; may be empty for recurring-only."},
+    "applicability": {"$ref": "#/$defs/predicate"},
+    "applicability_prose": {"type": "string", "minLength": 1, "description": "Human-readable applicability, verbatim where possible."},
+    "threshold_note": {"type": ["string", "null"], "description": "Thresholds copied EXACTLY, preserving FY-dollar year, e.g. '>$525M (FY2020 dollars)'."},
+    "approver": {"type": ["string", "null"]},
+    "recipients": {"type": "array", "items": {"type": "string"}},
+    "source_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "source_excerpt": {"type": "string", "maxLength": 300, "minLength": 1, "description": "Verbatim quote, <=300 chars."},
+    "notes": {"type": ["string", "null"], "description": "Verbatim expandable-note text from the table row."},
+    "plain_language_summary": {"type": "string", "minLength": 1, "description": "1-2 sentences: what the document is and why it exists."},
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_url", "table_name", "row_index", "retrieved_at", "row_hash", "note_captured"],
+      "properties": {
+        "source_url": {"type": "string", "format": "uri"},
+        "table_name": {"type": "string"},
+        "row_index": {"type": "integer", "minimum": 0},
+        "retrieved_at": {"type": "string", "format": "date-time"},
+        "row_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "note_captured": {"type": "boolean"}
+      }
+    }
+  },
+  "$defs": {
+    "predicate": {
+      "oneOf": [
+        {"$ref": "#/$defs/pred-all"},
+        {"$ref": "#/$defs/pred-any"},
+        {"$ref": "#/$defs/pred-not"},
+        {"$ref": "#/$defs/pred-eq"},
+        {"$ref": "#/$defs/pred-in"},
+        {"$ref": "#/$defs/pred-gte"},
+        {"$ref": "#/$defs/pred-lte"},
+        {"$ref": "#/$defs/pred-exists"},
+        {"$ref": "#/$defs/pred-literal"}
+      ]
+    },
+    "pred-all": {"type": "object", "required": ["op", "values"], "additionalProperties": false,
+      "properties": {"op": {"const": "all"}, "values": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/predicate"}}}},
+    "pred-any": {"type": "object", "required": ["op", "values"], "additionalProperties": false,
+      "properties": {"op": {"const": "any"}, "values": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/predicate"}}}},
+    "pred-not": {"type": "object", "required": ["op", "value"], "additionalProperties": false,
+      "properties": {"op": {"const": "not"}, "value": {"$ref": "#/$defs/predicate"}}},
+    "pred-eq": {"type": "object", "required": ["op", "field", "value"], "additionalProperties": false,
+      "properties": {"op": {"const": "eq"}, "field": {"type": "string"}, "value": {}}},
+    "pred-in": {"type": "object", "required": ["op", "field", "values"], "additionalProperties": false,
+      "properties": {"op": {"const": "in"}, "field": {"type": "string"}, "values": {"type": "array", "minItems": 1}}},
+    "pred-gte": {"type": "object", "required": ["op", "field", "value"], "additionalProperties": false,
+      "properties": {"op": {"const": "gte"}, "field": {"type": "string"}, "value": {"type": "number"}}},
+    "pred-lte": {"type": "object", "required": ["op", "field", "value"], "additionalProperties": false,
+      "properties": {"op": {"const": "lte"}, "field": {"type": "string"}, "value": {"type": "number"}}},
+    "pred-exists": {"type": "object", "required": ["op", "field"], "additionalProperties": false,
+      "properties": {"op": {"const": "exists"}, "field": {"type": "string"}}},
+    "pred-literal": {
+      "oneOf": [
+        {"type": "object", "required": ["literal"], "additionalProperties": false, "properties": {"literal": {"const": true}}},
+        {"type": "object", "required": ["op"], "additionalProperties": false, "properties": {"op": {"const": "literal"}, "value": {"const": true}}}
+      ]
+    }
+  }
+}

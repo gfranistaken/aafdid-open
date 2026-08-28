@@ -1,0 +1,95 @@
+[
+  {
+    "id": "uca",
+    "name": "Urgent Capability Acquisition",
+    "governing_dodi": "DoDI 5000.81",
+    "description": "Urgent Capability Acquisition: fields capability urgently to meet a specific, urgent operational need, layering a small set of unique information requirements on top of whichever other pathway a program would otherwise use.",
+    "selection_cues": [
+      "Fielding capability urgently to meet a specific, urgent operational need",
+      "JUON/JEON or Service urgent operational need designation",
+      "Time-critical warfighter capability gap"
+    ],
+    "lifecycle_summary": "No AAFDID overview page for UCA was captured in this extraction (see EXTRACTION_REPORT.md); this summary is limited to what the UCA Unique Information Requirements table itself shows: a Development Milestone and a Production and Deployment Milestone, each gated on ACAT level, plus items applying at other decision points.",
+    "overview_url": "https://www.waru.edu/aafdid/uca",
+    "aaf_url": "https://aaf.dau.edu/aaf/uca/",
+    "resources_url": null,
+    "requirements_status": "published"
+  },
+  {
+    "id": "mta",
+    "name": "Middle Tier of Acquisition",
+    "governing_dodi": "DoDI 5000.80",
+    "description": "Middle Tier of Acquisition: rapid prototyping or rapid fielding of residual or fully-functioning capability within an approved MTA program, bypassing some traditional milestone oversight.",
+    "selection_cues": [
+      "Rapid prototyping (fielding within 5 years) or rapid fielding (production start within 6 months) of proven technology",
+      "Program bypassing traditional milestone-based (MCA) oversight",
+      "Major or non-major system designation drives applicability of individual statutory/regulatory items"
+    ],
+    "lifecycle_summary": "No AAFDID overview page for MTA was captured in this extraction (see EXTRACTION_REPORT.md). Structurally, the captured tables show an MTA Program Entrance (ADM signed by the Decision Authority starts the MTA clock), submissions throughout program execution, and an MTA Program Exit; statutory/regulatory items apply by major/non-major system designation rather than by named milestone.",
+    "overview_url": "https://www.waru.edu/aafdid/mta",
+    "aaf_url": "https://aaf.dau.edu/aaf/mta/",
+    "resources_url": null,
+    "requirements_status": "published"
+  },
+  {
+    "id": "mca",
+    "name": "Major Capability Acquisition",
+    "governing_dodi": "DoDI 5000.85",
+    "description": "Major Capability Acquisition: the traditional milestone-based acquisition lifecycle (Milestones A/B/C to Full-Rate Production/Full Deployment) for MDAPs and other ACAT-designated programs.",
+    "selection_cues": [
+      "Traditional lifecycle program proceeding through Milestone A/B/C to FRP/FD",
+      "MDAP or ACAT I/II/III designation",
+      "Program managed against an Acquisition Program Baseline (APB)"
+    ],
+    "lifecycle_summary": "No AAFDID overview page for MCA was captured in this extraction (see EXTRACTION_REPORT.md). Structurally, the Milestone and Phase Information Requirements table shows the sequence Materiel Development Decision -> Milestone A -> CDD Validation -> Development RFP Release -> Milestone B -> Milestone C -> Full-Rate Production/Full Deployment Decision, plus an 'other' column for items applying outside those points and a set of recurring statutory/regulatory reports (DAES, MSAR, UCR) for MDAPs.",
+    "overview_url": "https://www.waru.edu/aafdid/mca",
+    "aaf_url": "https://aaf.dau.edu/aaf/mca/",
+    "resources_url": null,
+    "requirements_status": "published"
+  },
+  {
+    "id": "swa",
+    "name": "Software Acquisition",
+    "governing_dodi": "DoDI 5000.87",
+    "description": "DoDI 5000.87 Overview. The Software Acquisition Pathway (SWP) is authorized pursuant to FY20 National Defense Authorization Act (NDAA) Section 800 that directs SWP programs are not to be treated as MDAPs, and is intended to balance speed with rigor: (3) TREATMENT NOT AS MAJOR DEFENSE ACQUISITION PROGRAM.— Software acquired or developed using the authority under this section shall not be treated as a major defense acquisition program for purposes of section 2430 of title 10, United States Code, or Department of Defense Directive 5000.01 without the specific direction of the Under Secretary of Defense for Acquisition and Sustainment or a Senior Acquisition Executive. SWP values working software over comprehensive documentation but requires proper planning and coordination of strategies and designs commensurate with size and risk. Documentation isn't developed for compliance purposes to pass the next milestone (as there are none in the SWP), but rather to proceed with managed risk and continuous improvement throughout development.",
+    "selection_cues": [
+      "Programs managed along software acquisition pathways (application or embedded)",
+      "Values working software over comprehensive documentation; no traditional milestones",
+      "Statutorily not to be treated as an MDAP (FY20 NDAA §800) absent specific USD(A&S)/SAE direction"
+    ],
+    "lifecycle_summary": "DoDI 5000.87 Statutory Requirements. The Software Pathway intent is to reduce bureaucracy to maximize taxpayer investment and accelerate capability to our Warfighters. In turn, the desire approached is to reduce the documentation requirements and focus the program's efforts on planning and producing working software to enable rapid and continuous delivery. It is recognized that there are some statutory and regulatory information requirements that must be met such as a Component cost position, cybersecurity strategy, or bandwidth requirements review. (Note: a hybrid pathway adoption may require statutory requirements for associated hardware of the parent program). However, we take the view that many of the statutory requirements are information requirements that can be included in the Acquisition Strategy and not as stand-alone documents. (The team has not assessed the distinction between application and embedded software acquisition/pathway use wherein certain safety requirements may apply; e.g., nuclear surety.) DoDI 5000.87 Regulatory Requirements. Regulatory documents should be developed only if deemed essential to program execution. Some document content will be combined. Many regulatory information requirements are covered in the CNS, User Agreement, Acquisition Strategy, and Cost Estimates. Some regulatory information may still be required on a case by case basis, based on capabilities being delivered (e.g., waveform assessment if delivering new or modified signal formats). Decision Authorities as have discretion in the regulatory arena on what to require and when to require it.",
+    "overview_url": "https://www.waru.edu/aafdid/swa",
+    "aaf_url": "https://aaf.dau.edu/aaf/software/",
+    "resources_url": null,
+    "requirements_status": "published"
+  },
+  {
+    "id": "dbs",
+    "name": "Defense Business Systems",
+    "governing_dodi": "DoDI 5000.75",
+    "description": "Defense Business Systems: acquisition of business systems/capabilities supporting business operations, governed by 10 U.S.C. 2222 business process reengineering and enterprise architecture requirements.",
+    "selection_cues": [
+      "Business system/capability supporting business operations (not a weapon system)",
+      "Progresses through Authority to Proceed (ATP) decision points rather than MCA milestones"
+    ],
+    "lifecycle_summary": "No AAFDID overview page for DBS was captured in this extraction (see EXTRACTION_REPORT.md). Structurally, the DBS Statutory Requirements table shows execution phases Capability Need Identification -> Solution Analysis -> Functional Requirements & Acquisition Planning -> Acquisition Testing & Deployment -> Capability Support, gated by Authority to Proceed (ATP) decision points and Contract Award.",
+    "overview_url": "https://www.waru.edu/aafdid/dbs",
+    "aaf_url": "https://aaf.dau.edu/aaf/dbs/",
+    "resources_url": null,
+    "requirements_status": "published"
+  },
+  {
+    "id": "aos",
+    "name": "Acquisition of Services",
+    "governing_dodi": "DoDI 5000.74",
+    "description": "DoDI 5000.74 Overview. The DoDI 5000.74, “Defense Acquisition of Services,” is authorized pursuant to FY11 NDAA, section 863 “Requirements for the Acquisition of Services”. The DoDI 5000.74 establishes processes for identifying, assessing, reviewing, and validating requirements for the acquisition of services. The services acquisition process is comprised of seven-steps, broken into three phases: planning, developing, and executing. The seven-step process begins with the formation of the multi-functional team, followed by reviewing the current strategy, performing market research, defining the requirement, developing an acquisition strategy, executing the strategy, and managing performance during the post-award period.",
+    "selection_cues": [
+      "Services acquisition (not a system/end-item acquisition)"
+    ],
+    "lifecycle_summary": "DoDI 5000.74 Regulatory Requirements. Most regulatory information requirements are addressed in the Acquisition Strategy. Services Category Decision Authorities have the authority to determine what regulatory information is required. Please refer to DoDI 5000.74 for full policy regarding the use of the Acquisition of Services Pathway. Statutory sections referenced by the overview page: 4501 (Procurement of contract services: management structure); 4502 (Procurement of contract services: senior officials responsible for management of acquisition of contract services); 4505 (Procurement of services: tracking of purchases); 4506 (Procurement of services: data analysis and requirements validation); 4507 (Procurement of services: contracts for professional and technical services); 4508 (Contractor performance of acquisition functions closely associated with inherently governmental functions); 4509 (Contracts for advisory and assistance services: cost comparison studies).",
+    "overview_url": "https://www.waru.edu/aafdid/aos",
+    "aaf_url": "https://aaf.dau.edu/aaf/services/",
+    "resources_url": "https://aaf.dau.edu/aos/resources",
+    "requirements_status": "not_yet_published"
+  }
+]

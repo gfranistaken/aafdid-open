@@ -1,0 +1,222 @@
+{
+  "slug": "dbs-statutory-requirements",
+  "url": "https://www.waru.edu/aafdid/DBS-Statutory-Requirements",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "dbs-statutory-requirements",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "name": "Business Enterprise Architecture",
+            "execution_phase": "Capability Need Identification",
+            "decision_point": "Solution Analysis ATP",
+            "source": "10 USC 2222(g) (B)",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "6b45794da393012b28f5dae93a99adb8ea24dd36983705b6642ce760671b96c3"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "name": "Capability Requirements",
+            "execution_phase": "Capability Need Identification",
+            "decision_point": "Solution Analysis ATP",
+            "source": "10 USC 2222(d) (2)",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "fbbeac00676a887300010a27cbd6c93acdb8a7dedabb06ec808be7861c2d9433"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "name": "Business Process Reengineering",
+            "execution_phase": "Solution Analysis",
+            "decision_point": "Functional Requirements ATP",
+            "source": "10 USC 2222(g) (A)",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "fd04b25c6999661a35b83cc3ee5a1454497b5da828e021ec1e5034e337afebe3"
+        },
+        {
+          "row_index": 3,
+          "cells": {
+            "name": "CMO Certification",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Acquisition ATP",
+            "source": "10 USC 2222",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "55e94cd57a5f5a3f4f92a2cd2eaed53e78985508665a30c1a974715369beec68"
+        },
+        {
+          "row_index": 4,
+          "cells": {
+            "name": "Solution Approach (fulfills market research, analysis of alternatives, economic analysis)",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Acquisition ATP",
+            "source": "10 USC 2222(g) (C) for market research",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "bf40e58b8764692b742e0661683ca94e548caf5f408ca3c39563eef7f77866ce"
+        },
+        {
+          "row_index": 5,
+          "cells": {
+            "name": "Cybersecurity Strategy (for mission essential and mission critical IT)",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Acquisition ATP",
+            "source": "Federal Information Security Modernization Act",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "4956b36c088795ca0afb2adc7284948e332fce8b7c6a18d3017aaeaab2377711"
+        },
+        {
+          "row_index": 6,
+          "cells": {
+            "name": "Acquisition Strategy",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Acquisition ATP",
+            "source": "10 USC 2222(g) (1)(D)",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "b7da4230c84524d29983db8b355b0c2b736fa86d607e692f6501bd7be8714d97"
+        },
+        {
+          "row_index": 7,
+          "cells": {
+            "name": "Clinger-Cohen Act Compliance - Information Technology Management",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Acquisition ATP",
+            "source": "Title 40, Subtitle III (Division D, E)",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "eb5c5d3335451d577961b2b8853fbe7c6889887e109db37b5732b2979117a898"
+        },
+        {
+          "row_index": 8,
+          "cells": {
+            "name": "Auditability Compliance",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Acquisition ATP",
+            "source": "10 USC 2222(g) (1)(E) 10 USC Chapter 9A",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "b9a22cf640e2ffbfaff73962e23bf20b09a241ec40864beb0f531a3225a439ce"
+        },
+        {
+          "row_index": 9,
+          "cells": {
+            "name": "Clinger-Cohen Act Compliance",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Contract Award",
+            "source": "Title 40, Subtitle III (Division D, E)",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "46ff906e89c2cb9dd6f433015e58e6fa03516057760856c76f3c767381aca652"
+        },
+        {
+          "row_index": 10,
+          "cells": {
+            "name": "Full CCA compliance at first Limited Deployment 3 ATP ; confirmation of compliance at additional ATPs",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Limited Deployment ATP(s)",
+            "source": "Title 40, Subtitle III (Division D, E)",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "7e5060bd27ba864e5405b4cc7781dad18ca7f13e6ba14c6f921b6b1f8699dd70"
+        },
+        {
+          "row_index": 11,
+          "cells": {
+            "name": "Confirmation of CCA compliance Initial Operational Test and Evaluation Report (for business systems on the DOT&E oversight list)",
+            "execution_phase": "Functional Requirements & Acquisition Planning",
+            "decision_point": "Full Deployment ATP",
+            "source": "Title 40, Subtitle III (Division D, E)",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "846e8a2ef0b08d1b126411fc54b080e220acec32784f4dc00bc0416678dfa77a"
+        },
+        {
+          "row_index": 12,
+          "cells": {
+            "name": "Capability Support Plan",
+            "execution_phase": "Acquisition Testing & Deployment",
+            "decision_point": "Capability Support ATP",
+            "source": "10 USC 2222(b) (4) sustainment strategy",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "61bc60fefa793cb9a9c454250f0558341e6d0828bf6fd5bedd3b20d0d009b99a"
+        },
+        {
+          "row_index": 13,
+          "cells": {
+            "name": "DOT&E Report on IOT&E (for programs on DOT&E oversight list)",
+            "execution_phase": "Acquisition Testing & Deployment",
+            "decision_point": "Capability Support ATP",
+            "source": "10 USC 139",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "89151c108dabd0411d470c8a3fbbda013664903a2791b8752e9063d28d4eb0a0"
+        },
+        {
+          "row_index": 14,
+          "cells": {
+            "name": "Test and Evaluation Master Plan (for programs on DOT&E oversight list)",
+            "execution_phase": "Acquisition Testing & Deployment",
+            "decision_point": "Capability Support ATP",
+            "source": "10 USC 139",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "4f5790f5c876173185d6f49443558ebeaf2036d1515214b16f9c99df40a283d8"
+        },
+        {
+          "row_index": 15,
+          "cells": {
+            "name": "Operational Test Plan (for programs on DOT&E oversight list)",
+            "execution_phase": "Acquisition Testing & Deployment",
+            "decision_point": "Capability Support ATP",
+            "source": "10 USC 139",
+            "type": "Statutory"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "4adbf37962277b2fb34a7481757f45f1e76512e45bdb42198e27d38930ecb99d"
+        }
+      ]
+    }
+  ]
+}

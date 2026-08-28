@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: aafdid-open — open provenance-tracked dataset of the AAFDID process
+message: >-
+  If you use this dataset, please cite it. Also cite the underlying sources:
+  the AAFDID tool (https://www.waru.edu/aafdid) and each binding Source listed
+  in data/sources.json.
+type: dataset
+version: 0.1.0
+date-released: "2025-01-15"
+license: CC0-1.0
+authors:
+  - name: aafdid-open contributors
+    website: https://github.com/aafdid-open/aafdid-open
+keywords:
+  - acquisition
+  - DoD
+  - AAF
+  - AAFDID
+  - requirements
+  - dataset
+abstract: >-
+  Unofficial, normalized extraction of the Adaptive Acquisition Framework
+  Document Identification tool: pathways, lifecycle events, binding sources,
+  and information requirements with applicability predicates, verbatim notes,
+  exact thresholds, and row-level provenance. Includes a prose decision
+  procedure, intake questionnaire, canonical answer template, worked examples,
+  single-file bundles for LLMs, and an MCP server.

@@ -1,0 +1,47 @@
+{
+  "slug": "mca-statutory-program-breach-definitions",
+  "url": "https://www.waru.edu/aafdid/Statutory-Program-Breach-Definitions",
+  "retrieval_mode": "manual_export_pdf_print",
+  "extracted_at": "2026-08-28T04:40:04+00:00",
+  "tables": [
+    {
+      "name": "mca-statutory-program-breach-definitions",
+      "headers": [],
+      "rows": [
+        {
+          "row_index": 0,
+          "cells": {
+            "name": "Significant Nunn-McCurdy Unit Cost Breach",
+            "definition": "The cost growth threshold, as it relates to the current APB, is defined to be an increase of at least 15 percent over the program acquisition unit cost (PAUC) or average procurement unit cost (APUC) for the current program as shown in the current Baseline Estimate. The cost growth threshold, as it relates to the original APB, is defined to be an increase of at least 30 percent over the PAUC or APUC for the original program as shown in the original Baseline Estimate. Only the current APB will be revised.",
+            "source": "10 U.S.C. 4371-4377"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "cc769a30d15e42925cfd8e25eba35f25121d7f542179ee35a76d107587306096"
+        },
+        {
+          "row_index": 1,
+          "cells": {
+            "name": "Critical Nunn-McCurdy Unit Cost Breaches",
+            "definition": "The cost growth threshold, as it relates to the current APB, is defined to be an increase of at least 25 percent over the PAUC or APUC for the program or subprogram as shown in the current Baseline Estimate/APB. The cost growth threshold, as it relates to the original APB, is defined to be an increase of at least 50 percent over the PAUC or APUC for the program or subprogram as shown in the original Baseline Estimate/APB for the program or subprogram. If the program or subprogram is certified rather than terminated, the most recent major milestone must be rescinded and a new milestone is required after certification. The program establishes a revised original Baseline Estimate/APB that reflects MDA certification and approval.",
+            "source": "10 U.S.C. 4371-4375"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "30fb2dc784efdccec05febb5fef05abdc858b08d3a07d652ccdea39e6bd3758c"
+        },
+        {
+          "row_index": 2,
+          "cells": {
+            "name": "Cost or Schedule Growth Notification for a 10 U.S.C. 4252 Certified Program",
+            "definition": "The PM for an MDAP that has received Milestone B certification will immediately notify the MDA of any changes to the program or a designated major subprogram of such program that alter the substantive basis for the certification of the milestone decision.",
+            "source": "10 U.S.C. 4252"
+          },
+          "notes": [],
+          "note_captured": true,
+          "row_hash": "59a442684f43511d82b9bba254774f85b89be327b63e379595f44a0d20b9ce1a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "mca.mdd",
+    "pathway_id": "mca",
+    "kind": "decision_point",
+    "name": "Materiel Development Decision (MDD)",
+    "sequence": 0,
+    "description": "Entry point into the MCA lifecycle; mandatory decision point before entering any phase of the acquisition system.",
+    "decision_authority": "MDA"
+  },
+  {
+    "id": "mca.ms_a",
+    "pathway_id": "mca",
+    "kind": "milestone",
+    "name": "Milestone A",
+    "sequence": 1,
+    "description": "Milestone approval to enter the Technology Maturation and Risk Reduction phase.",
+    "decision_authority": "MDA"
+  },
+  {
+    "id": "mca.cdd_val",
+    "pathway_id": "mca",
+    "kind": "decision_point",
+    "name": "Capability Development Document (CDD) Validation",
+    "sequence": 2,
+    "description": "Validation of the CDD by the requirements validation authority.",
+    "decision_authority": null
+  },
+  {
+    "id": "mca.dev_rfp_rel",
+    "pathway_id": "mca",
+    "kind": "decision_point",
+    "name": "Development RFP Release Decision Point",
+    "sequence": 3,
+    "description": "Decision point authorizing release of the Engineering and Manufacturing Development request for proposals.",
+    "decision_authority": "MDA"
+  },
+  {
+    "id": "mca.ms_b",
+    "pathway_id": "mca",
+    "kind": "milestone",
+    "name": "Milestone B",
+    "sequence": 4,
+    "description": "Milestone approval to enter Engineering and Manufacturing Development.",
+    "decision_authority": "MDA"
+  },
+  {
+    "id": "mca.ms_c",
+    "pathway_id": "mca",
+    "kind": "milestone",
+    "name": "Milestone C",
+    "sequence": 5,
+    "description": "Milestone approval to enter Production and Deployment (or, for software-intensive programs without procurement, limited deployment).",
+    "decision_authority": "MDA"
+  },
+  {
+    "id": "mca.frp_dec",
+    "pathway_id": "mca",
+    "kind": "milestone",
+    "name": "Full-Rate Production / Full Deployment Decision",
+    "sequence": 6,
+    "description": "Decision authorizing full-rate production or full deployment.",
+    "decision_authority": "MDA"
+  },
+  {
+    "id": "mca.other",
+    "pathway_id": "mca",
+    "kind": "conditional",
+    "name": "Other (as required)",
+    "sequence": 7,
+    "description": "Catch-all column in the source table for applicability outside the named milestones/decision points (e.g. as-required updates); expanded here from the table's 'OTHER' column, not a named event in DoDI 5000.85 itself.",
+    "decision_authority": null
+  },
+  {
+    "id": "recurring.mca",
+    "pathway_id": "mca",
+    "kind": "recurring",
+    "name": "Recurring reporting (ongoing)",
+    "sequence": 99,
+    "description": "Synthetic event marking recurring/periodic MCA reports not tied to a single lifecycle milestone (e.g. DAES, MSAR, UCR).",
+    "decision_authority": null
+  },
+  {
+    "id": "mta.program_entrance",
+    "pathway_id": "mta",
+    "kind": "phase_entry",
+    "name": "MTA Program Entrance",
+    "sequence": 0,
+    "description": "Point at which a program enters the Middle Tier of Acquisition pathway (ADM signed by the Decision Authority starts the MTA clock).",
+    "decision_authority": "DA"
+  },
+  {
+    "id": "mta.program_execution",
+    "pathway_id": "mta",
+    "kind": "recurring",
+    "name": "Throughout MTA Program Execution",
+    "sequence": 1,
+    "description": "Ongoing submissions required for the duration of MTA program execution.",
+    "decision_authority": null
+  },
+  {
+    "id": "mta.program_exit",
+    "pathway_id": "mta",
+    "kind": "phase_exit",
+    "name": "At MTA Program Exit",
+    "sequence": 2,
+    "description": "Point at which an MTA program exits the pathway (transition, termination, or outcome determination).",
+    "decision_authority": "DA"
+  },
+  {
+    "id": "swa.entering_planning_phase",
+    "pathway_id": "swa",
+    "kind": "phase_entry",
+    "name": "Entering the Planning Phase",
+    "sequence": 0,
+    "description": "Entry into the SWA Planning phase.",
+    "decision_authority": null
+  },
+  {
+    "id": "swa.entering_execution_phase",
+    "pathway_id": "swa",
+    "kind": "phase_entry",
+    "name": "Entering the Execution Phase",
+    "sequence": 1,
+    "description": "Entry into the SWA Execution phase.",
+    "decision_authority": null
+  },
+  {
+    "id": "swa.during_execution_phase",
+    "pathway_id": "swa",
+    "kind": "recurring",
+    "name": "During the Execution Phase",
+    "sequence": 2,
+    "description": "Ongoing, throughout SWA Execution.",
+    "decision_authority": null
+  },
+  {
+    "id": "swa.each_decision_point",
+    "pathway_id": "swa",
+    "kind": "conditional",
+    "name": "Each Decision Point",
+    "sequence": 3,
+    "description": "Applies at every SWA decision point (SWA has no fixed milestones; decision points are set by the Decision Authority per DoDI 5000.87).",
+    "decision_authority": "DA"
+  },
+  {
+    "id": "uca.development",
+    "pathway_id": "uca",
+    "kind": "milestone",
+    "name": "Development Milestone",
+    "sequence": 0,
+    "description": "UCA milestone authorizing entry into development.",
+    "decision_authority": "MDA / Service level (if not under DOT&E oversight)"
+  },
+  {
+    "id": "uca.production",
+    "pathway_id": "uca",
+    "kind": "milestone",
+    "name": "Production and Deployment Milestone",
+    "sequence": 1,
+    "description": "UCA milestone authorizing production and deployment.",
+    "decision_authority": "MDA / Service level (if not under DOT&E oversight)"
+  },
+  {
+    "id": "uca.other",
+    "pathway_id": "uca",
+    "kind": "conditional",
+    "name": "Other",
+    "sequence": 2,
+    "description": "Catch-all column in the source table for UCA information requirements applying outside the Development/Production milestones (e.g. disposition report, RAA recommendation).",
+    "decision_authority": null
+  },
+  {
+    "id": "dbs.solution_analysis_atp",
+    "pathway_id": "dbs",
+    "kind": "decision_point",
+    "name": "Solution Analysis ATP",
+    "sequence": 0,
+    "description": "Authority to Proceed into Solution Analysis (execution phase: Capability Need Identification).",
+    "decision_authority": null
+  },
+  {
+    "id": "dbs.functional_requirements_atp",
+    "pathway_id": "dbs",
+    "kind": "decision_point",
+    "name": "Functional Requirements ATP",
+    "sequence": 1,
+    "description": "Authority to Proceed into Functional Requirements definition (execution phase: Solution Analysis).",
+    "decision_authority": null
+  },
+  {
+    "id": "dbs.acquisition_atp",
+    "pathway_id": "dbs",
+    "kind": "decision_point",
+    "name": "Acquisition ATP",
+    "sequence": 2,
+    "description": "Authority to Proceed into Acquisition (execution phase: Functional Requirements & Acquisition Planning).",
+    "decision_authority": null
+  },
+  {
+    "id": "dbs.contract_award",
+    "pathway_id": "dbs",
+    "kind": "milestone",
+    "name": "Contract Award",
+    "sequence": 3,
+    "description": "Contract award (execution phase: Functional Requirements & Acquisition Planning).",
+    "decision_authority": null
+  },
+  {
+    "id": "dbs.limited_deployment_atp",
+    "pathway_id": "dbs",
+    "kind": "decision_point",
+    "name": "Limited Deployment ATP(s)",
+    "sequence": 4,
+    "description": "Authority to Proceed into Limited Deployment (execution phase: Functional Requirements & Acquisition Planning).",
+    "decision_authority": null
+  },
+  {
+    "id": "dbs.full_deployment_atp",
+    "pathway_id": "dbs",
+    "kind": "decision_point",
+    "name": "Full Deployment ATP",
+    "sequence": 5,
+    "description": "Authority to Proceed into Full Deployment (execution phase: Functional Requirements & Acquisition Planning).",
+    "decision_authority": null
+  },
+  {
+    "id": "dbs.capability_support_atp",
+    "pathway_id": "dbs",
+    "kind": "decision_point",
+    "name": "Capability Support ATP",
+    "sequence": 6,
+    "description": "Authority to Proceed into Capability Support (execution phase: Acquisition Testing & Deployment).",
+    "decision_authority": null
+  }
+]
